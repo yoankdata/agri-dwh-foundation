@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:15
+    container_name: agri_dwh_pg
+    environment:
+      POSTGRES_USER: agri
+      POSTGRES_PASSWORD: agri
+      POSTGRES_DB: agri_dwh
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+volumes:
+  pgdata:

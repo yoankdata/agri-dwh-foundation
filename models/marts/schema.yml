@@ -1,0 +1,33 @@
+version: 2
+
+models:
+  - name: dim_time
+    columns:
+      - name: date_id
+        tests: [not_null, unique]
+
+  - name: fact_sales
+    columns:
+      - name: sale_id
+        tests: [not_null, unique]
+      - name: farm_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_farm')
+                field: farm_id
+      - name: crop_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_crop')
+                field: crop_id
+      - name: date_id
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_time')
+                field: date_id

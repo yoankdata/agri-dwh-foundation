@@ -1,0 +1,14 @@
+
+    
+    
+    
+    create table "agri_dwh"."stg_raw"."crops" ("crop_id" text,"crop_name" text)
+  ;
+    -- dbt seed --
+    
+          insert into "agri_dwh"."stg_raw"."crops" ("crop_id", "crop_name") values
+          (%s,%s),(%s,%s),(%s,%s),(%s,%s),(%s,%s),(%s,%s),(%s,%s),(%s,%s),(%s,%s),(%s,%s),(%s,%s),(%s,%s)
+      
+
+;
+  

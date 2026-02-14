@@ -1,0 +1,62 @@
+name: dbt-build
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  dbt:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:15
+        env:
+          POSTGRES_USER: agri
+          POSTGRES_PASSWORD: agri
+          POSTGRES_DB: agri_dwh
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd="pg_isready -U agri -d agri_dwh"
+          --health-interval=5s
+          --health-timeout=5s
+          --health-retries=10
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install deps
+        run: |
+          pip install dbt-postgres==1.11.2
+          cd agri_dwh
+          dbt deps
+
+      - name: Create dbt profile
+        run: |
+          mkdir -p ~/.dbt
+          cat > ~/.dbt/profiles.yml << 'EOF'
+          agri_dwh:
+            target: ci
+            outputs:
+              ci:
+                type: postgres
+                host: localhost
+                user: agri
+                password: agri
+                port: 5432
+                dbname: agri_dwh
+                schema: ci
+                threads: 4
+          EOF
+
+      - name: Generate dataset + seed + build
+        run: |
+          python generate_agri_dataset.py
+          cd agri_dwh
+          dbt seed --full-refresh
+          dbt build
