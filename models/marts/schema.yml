@@ -2,11 +2,23 @@ version: 2
 
 models:
   - name: dim_time
+    config:
+      tags: ["gold", "dim"]
     columns:
       - name: date_id
         tests: [not_null, unique]
 
+  - name: dim_farm
+    config:
+      tags: ["gold", "dim"]
+
+  - name: dim_crop
+    config:
+      tags: ["gold", "dim"]
+
   - name: fact_sales
+    config:
+      tags: ["gold", "fact"]
     columns:
       - name: sale_id
         tests: [not_null, unique]

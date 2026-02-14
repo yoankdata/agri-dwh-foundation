@@ -1,18 +1,51 @@
 
       
-        
-        
-        delete from "agri_dwh"."mart"."fact_sales" as DBT_INTERNAL_DEST
-        where (sale_id) in (
-            select distinct sale_id
-            from "fact_sales__dbt_tmp100951915386" as DBT_INTERNAL_SOURCE
-        );
-
+  
     
 
-    insert into "agri_dwh"."mart"."fact_sales" ("sale_id", "farm_id", "crop_id", "date_id", "sale_date", "quantity_tons", "sale_price_fcfa_per_kg", "revenue_fcfa")
-    (
-        select "sale_id", "farm_id", "crop_id", "date_id", "sale_date", "quantity_tons", "sale_price_fcfa_per_kg", "revenue_fcfa"
-        from "fact_sales__dbt_tmp100951915386"
-    )
+  create  table "agri_dwh"."mart"."fact_sales__dbt_tmp"
+  
+  
+    as
+  
+  (
+    
+
+with s as (
+  select *
+  from "agri_dwh"."stg"."stg_sales"
+  where farm_id is not null
+
+  
+),
+
+dedup as (
+  select
+    *,
+    row_number() over (
+      partition by sale_id
+      order by sale_date desc, revenue_fcfa desc
+    ) as rn
+  from s
+),
+
+t as (
+  select * from "agri_dwh"."mart"."dim_time"
+)
+
+select
+  d.sale_id,
+  d.farm_id,
+  d.crop_id,
+  t.date_id,
+  d.sale_date,
+  d.quantity_tons,
+  d.sale_price_fcfa_per_kg,
+  d.revenue_fcfa
+from dedup d
+join t
+  on d.sale_date = t.date
+where d.rn = 1
+  );
+  
   
