@@ -43,3 +43,22 @@ models:
               arguments:
                 to: ref('dim_time')
                 field: date_id
+
+  - name: kpi_monthly
+    columns:
+      - name: month
+        tests: [not_null]
+
+  - name: volatility_analysis
+    columns:
+      - name: risk_category
+        tests:
+          - accepted_values:
+              values: ['Low Risk', 'Medium Risk', 'High Risk']
+
+  - name: logistics_margin
+    columns:
+      - name: region
+        tests: [not_null]
+
+  - name: data_quality_metrics

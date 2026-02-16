@@ -19052,3 +19052,2101 @@ select distinct
 [0m10:33:04.579904 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012A3664A750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012A37F7C050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012A37F7F8B0>]}
 [0m10:33:04.580428 [debug] [MainThread]: Flushing usage events
 [0m10:33:05.616667 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:53:39.533026 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013AAF5EB620>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013AB0A2F890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013AB0A2FD90>]}
+
+
+============================== 23:53:39.557240 | a5279a57-3fbe-4d6f-9d41-c13fb34d42eb ==============================
+[0m23:53:39.557240 [info ] [MainThread]: Running with dbt=1.11.2
+[0m23:53:39.562816 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\kba98\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt run --select mart_kpi_global mart_volatility_analysis mart_logistics_margin mart_data_quality_metrics', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\kba98\\.gemini\\antigravity\\scratch\\agri-dwh-foundation\\logs'}
+[0m23:53:42.331717 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'a5279a57-3fbe-4d6f-9d41-c13fb34d42eb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013AAFC4B100>]}
+[0m23:53:43.025574 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'a5279a57-3fbe-4d6f-9d41-c13fb34d42eb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013AAE0C5D00>]}
+[0m23:53:43.037837 [info ] [MainThread]: Registered adapter: postgres=1.10.0
+[0m23:53:45.689346 [debug] [MainThread]: checksum: 3d40d8bbe1bef07db1c24822f2dbfff8bc07f2a48ed4fe2658a40653aec0b54b, vars: {}, profile: , target: , version: 1.11.2
+[0m23:53:53.310881 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 4 files added, 0 files changed.
+[0m23:53:53.314517 [debug] [MainThread]: Partial parsing: added file: agri_dwh://models\marts\mart_volatility_analysis.sql
+[0m23:53:53.316172 [debug] [MainThread]: Partial parsing: added file: agri_dwh://models\marts\mart_logistics_margin.sql
+[0m23:53:53.318937 [debug] [MainThread]: Partial parsing: added file: agri_dwh://models\marts\mart_kpi_global.sql
+[0m23:53:53.320795 [debug] [MainThread]: Partial parsing: added file: agri_dwh://models\marts\mart_data_quality_metrics.sql
+[0m23:53:55.240767 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'a5279a57-3fbe-4d6f-9d41-c13fb34d42eb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013AB215DB50>]}
+[0m23:53:55.647298 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\kba98\.gemini\antigravity\scratch\agri-dwh-foundation\target\manifest.json
+[0m23:53:55.701994 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\kba98\.gemini\antigravity\scratch\agri-dwh-foundation\target\semantic_manifest.json
+[0m23:53:55.878832 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'a5279a57-3fbe-4d6f-9d41-c13fb34d42eb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013AB1F6FA70>]}
+[0m23:53:55.881103 [info ] [MainThread]: Found 11 models, 5 seeds, 10 data tests, 581 macros
+[0m23:53:55.884038 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'a5279a57-3fbe-4d6f-9d41-c13fb34d42eb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013AB1ED7150>]}
+[0m23:53:55.897849 [info ] [MainThread]: 
+[0m23:53:55.899932 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m23:53:55.902257 [info ] [MainThread]: 
+[0m23:53:55.905173 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m23:53:55.925453 [debug] [ThreadPool]: Acquiring new postgres connection 'list_agri_dwh'
+[0m23:54:04.581647 [debug] [ThreadPool]: Using postgres connection "list_agri_dwh"
+[0m23:54:04.584019 [debug] [ThreadPool]: On list_agri_dwh: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "connection_name": "list_agri_dwh"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m23:54:04.585740 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:54:04.944710 [debug] [ThreadPool]: SQL status: SELECT 9 in 0.359 seconds
+[0m23:54:04.949552 [debug] [ThreadPool]: On list_agri_dwh: Close
+[0m23:54:04.958964 [debug] [ThreadPool]: Acquiring new postgres connection 'list_agri_dwh_raw'
+[0m23:54:04.965187 [debug] [ThreadPool]: Acquiring new postgres connection 'list_agri_dwh_mart'
+[0m23:54:04.985040 [debug] [ThreadPool]: Using postgres connection "list_agri_dwh_raw"
+[0m23:54:04.994855 [debug] [ThreadPool]: Using postgres connection "list_agri_dwh_mart"
+[0m23:54:04.996867 [debug] [ThreadPool]: Acquiring new postgres connection 'list_agri_dwh_stg'
+[0m23:54:04.998147 [debug] [ThreadPool]: On list_agri_dwh_raw: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "connection_name": "list_agri_dwh_raw"} */
+select
+      'agri_dwh' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'raw'
+    union all
+    select
+      'agri_dwh' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'raw'
+    union all
+    select
+      'agri_dwh' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'raw'
+  
+[0m23:54:04.999561 [debug] [ThreadPool]: On list_agri_dwh_mart: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "connection_name": "list_agri_dwh_mart"} */
+select
+      'agri_dwh' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'mart'
+    union all
+    select
+      'agri_dwh' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'mart'
+    union all
+    select
+      'agri_dwh' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'mart'
+  
+[0m23:54:05.005234 [debug] [ThreadPool]: Using postgres connection "list_agri_dwh_stg"
+[0m23:54:05.006412 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:54:05.008054 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:54:05.009657 [debug] [ThreadPool]: On list_agri_dwh_stg: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "connection_name": "list_agri_dwh_stg"} */
+select
+      'agri_dwh' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'stg'
+    union all
+    select
+      'agri_dwh' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'stg'
+    union all
+    select
+      'agri_dwh' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'stg'
+  
+[0m23:54:05.012440 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:54:05.122227 [debug] [ThreadPool]: SQL status: SELECT 5 in 0.116 seconds
+[0m23:54:05.127605 [debug] [ThreadPool]: On list_agri_dwh_raw: ROLLBACK
+[0m23:54:05.129309 [debug] [ThreadPool]: SQL status: SELECT 4 in 0.121 seconds
+[0m23:54:05.133741 [debug] [ThreadPool]: On list_agri_dwh_mart: ROLLBACK
+[0m23:54:05.135133 [debug] [ThreadPool]: On list_agri_dwh_raw: Close
+[0m23:54:05.143267 [debug] [ThreadPool]: On list_agri_dwh_mart: Close
+[0m23:54:05.152383 [debug] [ThreadPool]: SQL status: SELECT 3 in 0.140 seconds
+[0m23:54:05.158309 [debug] [ThreadPool]: On list_agri_dwh_stg: ROLLBACK
+[0m23:54:05.161251 [debug] [ThreadPool]: On list_agri_dwh_stg: Close
+[0m23:54:05.184659 [debug] [MainThread]: Using postgres connection "master"
+[0m23:54:05.186302 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m23:54:05.187709 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:54:05.275991 [debug] [MainThread]: SQL status: SELECT 3 in 0.088 seconds
+[0m23:54:05.285113 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'a5279a57-3fbe-4d6f-9d41-c13fb34d42eb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013AB20AD570>]}
+[0m23:54:05.287254 [debug] [MainThread]: On master: ROLLBACK
+[0m23:54:05.291017 [debug] [MainThread]: On master: COMMIT
+[0m23:54:05.292808 [debug] [MainThread]: Using postgres connection "master"
+[0m23:54:05.293759 [debug] [MainThread]: On master: COMMIT
+[0m23:54:05.297434 [debug] [MainThread]: SQL status: COMMIT in 0.003 seconds
+[0m23:54:05.299041 [debug] [MainThread]: On master: Close
+[0m23:54:05.332825 [debug] [Thread-3 (]: Began running node model.agri_dwh.mart_logistics_margin
+[0m23:54:05.334415 [debug] [Thread-1 (]: Began running node model.agri_dwh.mart_data_quality_metrics
+[0m23:54:05.336466 [debug] [Thread-2 (]: Began running node model.agri_dwh.mart_kpi_global
+[0m23:54:05.338503 [debug] [Thread-4 (]: Began running node model.agri_dwh.mart_volatility_analysis
+[0m23:54:05.340985 [info ] [Thread-3 (]: 3 of 4 START sql view model mart.mart_logistics_margin ......................... [RUN]
+[0m23:54:05.342655 [info ] [Thread-1 (]: 1 of 4 START sql view model mart.mart_data_quality_metrics ..................... [RUN]
+[0m23:54:05.349729 [debug] [Thread-3 (]: Acquiring new postgres connection 'model.agri_dwh.mart_logistics_margin'
+[0m23:54:05.345031 [info ] [Thread-2 (]: 2 of 4 START sql view model mart.mart_kpi_global ............................... [RUN]
+[0m23:54:05.353213 [debug] [Thread-1 (]: Acquiring new postgres connection 'model.agri_dwh.mart_data_quality_metrics'
+[0m23:54:05.355651 [debug] [Thread-3 (]: Began compiling node model.agri_dwh.mart_logistics_margin
+[0m23:54:05.347367 [info ] [Thread-4 (]: 4 of 4 START sql view model mart.mart_volatility_analysis ...................... [RUN]
+[0m23:54:05.359030 [debug] [Thread-2 (]: Acquiring new postgres connection 'model.agri_dwh.mart_kpi_global'
+[0m23:54:05.361033 [debug] [Thread-1 (]: Began compiling node model.agri_dwh.mart_data_quality_metrics
+[0m23:54:05.392937 [debug] [Thread-4 (]: Acquiring new postgres connection 'model.agri_dwh.mart_volatility_analysis'
+[0m23:54:05.397610 [debug] [Thread-3 (]: Writing injected SQL for node "model.agri_dwh.mart_logistics_margin"
+[0m23:54:05.398609 [debug] [Thread-2 (]: Began compiling node model.agri_dwh.mart_kpi_global
+[0m23:54:05.413566 [debug] [Thread-1 (]: Writing injected SQL for node "model.agri_dwh.mart_data_quality_metrics"
+[0m23:54:05.415914 [debug] [Thread-4 (]: Began compiling node model.agri_dwh.mart_volatility_analysis
+[0m23:54:05.429866 [debug] [Thread-2 (]: Writing injected SQL for node "model.agri_dwh.mart_kpi_global"
+[0m23:54:05.446658 [debug] [Thread-4 (]: Writing injected SQL for node "model.agri_dwh.mart_volatility_analysis"
+[0m23:54:05.448991 [debug] [Thread-3 (]: Began executing node model.agri_dwh.mart_logistics_margin
+[0m23:54:05.488087 [debug] [Thread-1 (]: Began executing node model.agri_dwh.mart_data_quality_metrics
+[0m23:54:05.593043 [debug] [Thread-2 (]: Began executing node model.agri_dwh.mart_kpi_global
+[0m23:54:05.609493 [debug] [Thread-4 (]: Began executing node model.agri_dwh.mart_volatility_analysis
+[0m23:54:05.726762 [debug] [Thread-3 (]: Writing runtime sql for node "model.agri_dwh.mart_logistics_margin"
+[0m23:54:05.734157 [debug] [Thread-2 (]: Writing runtime sql for node "model.agri_dwh.mart_kpi_global"
+[0m23:54:05.747720 [debug] [Thread-1 (]: Writing runtime sql for node "model.agri_dwh.mart_data_quality_metrics"
+[0m23:54:05.751799 [debug] [Thread-4 (]: Writing runtime sql for node "model.agri_dwh.mart_volatility_analysis"
+[0m23:54:05.759891 [debug] [Thread-2 (]: Using postgres connection "model.agri_dwh.mart_kpi_global"
+[0m23:54:05.762473 [debug] [Thread-2 (]: On model.agri_dwh.mart_kpi_global: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "model.agri_dwh.mart_kpi_global"} */
+
+  create view "agri_dwh"."mart"."mart_kpi_global__dbt_tmp"
+    
+    
+  as (
+    
+
+with sales as (
+    select * from "agri_dwh"."mart"."fact_sales"
+),
+farms as (
+    select * from "agri_dwh"."mart"."dim_farm"
+)
+
+select
+    sum(revenue_fcfa) as total_revenue,
+    -- Marge brute simulée à 40% (Revenue - 60% coûts)
+    round((sum(revenue_fcfa) - sum(revenue_fcfa * 0.6)) / sum(revenue_fcfa) * 100, 2) as gross_margin_pct,
+    -- Rendement moyen (somme tonnes / somme hectares)
+    round(sum(quantity_tons) / nullif(sum(f.size_hectares), 0), 2) as avg_yield,
+    round(avg(sale_price_fcfa_per_kg), 0) as avg_market_price
+from sales s
+join farms f on s.farm_id = f.farm_id
+  );
+[0m23:54:05.764778 [debug] [Thread-1 (]: Using postgres connection "model.agri_dwh.mart_data_quality_metrics"
+[0m23:54:05.766583 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m23:54:05.769121 [debug] [Thread-1 (]: On model.agri_dwh.mart_data_quality_metrics: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "model.agri_dwh.mart_data_quality_metrics"} */
+
+  create view "agri_dwh"."mart"."mart_data_quality_metrics__dbt_tmp"
+    
+    
+  as (
+    
+
+with metrics as (
+    select
+        'fact_sales' as table_name,
+        count(*) as row_count,
+        (sum(case when sale_id is null then 1 else 0 end)::float / count(*)) * 100 as null_pct,
+        max(sale_date) as last_updated
+    from "agri_dwh"."mart"."fact_sales"
+    
+    union all
+    
+    select
+        'stg_market_prices',
+        count(*),
+        (sum(case when market_price_fcfa_per_kg is null then 1 else 0 end)::float / count(*)) * 100,
+        max(date)
+    from "agri_dwh"."stg"."stg_market_prices"
+
+    union all
+
+    select
+        'stg_weather',
+        count(*),
+        (sum(case when temperature_avg is null then 1 else 0 end)::float / count(*)) * 100,
+        max(date)
+    from "agri_dwh"."stg"."stg_weather"
+)
+
+select * from metrics
+  );
+[0m23:54:05.772225 [debug] [Thread-4 (]: Using postgres connection "model.agri_dwh.mart_volatility_analysis"
+[0m23:54:05.774079 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m23:54:05.775653 [debug] [Thread-3 (]: Using postgres connection "model.agri_dwh.mart_logistics_margin"
+[0m23:54:05.777981 [debug] [Thread-4 (]: On model.agri_dwh.mart_volatility_analysis: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "model.agri_dwh.mart_volatility_analysis"} */
+
+  create view "agri_dwh"."mart"."mart_volatility_analysis__dbt_tmp"
+    
+    
+  as (
+    
+
+with market as (
+    select * from "agri_dwh"."stg"."stg_market_prices"
+),
+crops as (
+    select * from "agri_dwh"."mart"."dim_crop"
+),
+sales as (
+    select * from "agri_dwh"."mart"."fact_sales"
+),
+weather as (
+    select * from "agri_dwh"."stg"."stg_weather"
+),
+farms as (
+    select * from "agri_dwh"."mart"."dim_farm"
+),
+
+volatility as (
+    select 
+        crop_id,
+        stddev(market_price_fcfa_per_kg) as price_stddev
+    from market
+    group by 1
+),
+
+correlations as (
+    select
+        s.crop_id,
+        -- Corrélation pluie vs rendement (rendement = qté / surface)
+        corr(w.rainfall_mm, s.quantity_tons / f.size_hectares) as weather_yield_corr
+    from sales s
+    join farms f on s.farm_id = f.farm_id
+    join weather w on f.region = w.region and s.sale_date = w.date
+    group by 1
+)
+
+select
+    c.crop_name as crop,
+    coalesce(v.price_stddev, 0) as price_stddev,
+    coalesce(corr.weather_yield_corr, 0) as weather_yield_corr,
+    case 
+        when v.price_stddev > 100 then 'High Risk'
+        when v.price_stddev > 50 then 'Medium Risk'
+        else 'Low Risk'
+    end as risk_category
+from crops c
+left join volatility v on c.crop_id = v.crop_id
+left join correlations corr on c.crop_id = corr.crop_id
+  );
+[0m23:54:05.781741 [debug] [Thread-3 (]: On model.agri_dwh.mart_logistics_margin: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "model.agri_dwh.mart_logistics_margin"} */
+
+  create view "agri_dwh"."mart"."mart_logistics_margin__dbt_tmp"
+    
+    
+  as (
+    
+
+with sales as (
+    select * from "agri_dwh"."mart"."fact_sales"
+),
+farms as (
+    select * from "agri_dwh"."mart"."dim_farm"
+)
+
+select
+    f.region,
+    -- Coût logistique estimé variable selon la région
+    sum(
+        case 
+            when f.region = 'Nord' then s.revenue_fcfa * 0.20
+            when f.region = 'Ouest' then s.revenue_fcfa * 0.15
+            else s.revenue_fcfa * 0.10
+        end
+    ) as logistic_cost,
+    
+    -- Marge Nette = Rev - Coût Prod (60%) - Coût Logistique
+    sum(
+        s.revenue_fcfa 
+        - (s.revenue_fcfa * 0.60) 
+        - (
+            case 
+                when f.region = 'Nord' then s.revenue_fcfa * 0.20
+                when f.region = 'Ouest' then s.revenue_fcfa * 0.15
+                else s.revenue_fcfa * 0.10
+            end
+        )
+    ) as net_margin
+from sales s
+join farms f on s.farm_id = f.farm_id
+group by 1
+  );
+[0m23:54:05.783822 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m23:54:05.786119 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m23:54:05.922073 [debug] [Thread-2 (]: SQL status: CREATE VIEW in 0.156 seconds
+[0m23:54:05.923732 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.150 seconds
+[0m23:54:05.947566 [debug] [Thread-4 (]: SQL status: CREATE VIEW in 0.164 seconds
+[0m23:54:05.950545 [debug] [Thread-2 (]: Using postgres connection "model.agri_dwh.mart_kpi_global"
+[0m23:54:05.962036 [debug] [Thread-3 (]: SQL status: CREATE VIEW in 0.176 seconds
+[0m23:54:05.961365 [debug] [Thread-1 (]: Using postgres connection "model.agri_dwh.mart_data_quality_metrics"
+[0m23:54:05.973425 [debug] [Thread-4 (]: Using postgres connection "model.agri_dwh.mart_volatility_analysis"
+[0m23:54:05.975534 [debug] [Thread-2 (]: On model.agri_dwh.mart_kpi_global: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "model.agri_dwh.mart_kpi_global"} */
+alter table "agri_dwh"."mart"."mart_kpi_global__dbt_tmp" rename to "mart_kpi_global"
+[0m23:54:05.987194 [debug] [Thread-3 (]: Using postgres connection "model.agri_dwh.mart_logistics_margin"
+[0m23:54:05.989559 [debug] [Thread-1 (]: On model.agri_dwh.mart_data_quality_metrics: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "model.agri_dwh.mart_data_quality_metrics"} */
+alter table "agri_dwh"."mart"."mart_data_quality_metrics__dbt_tmp" rename to "mart_data_quality_metrics"
+[0m23:54:05.992378 [debug] [Thread-4 (]: On model.agri_dwh.mart_volatility_analysis: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "model.agri_dwh.mart_volatility_analysis"} */
+alter table "agri_dwh"."mart"."mart_volatility_analysis__dbt_tmp" rename to "mart_volatility_analysis"
+[0m23:54:05.994594 [debug] [Thread-3 (]: On model.agri_dwh.mart_logistics_margin: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "model.agri_dwh.mart_logistics_margin"} */
+alter table "agri_dwh"."mart"."mart_logistics_margin__dbt_tmp" rename to "mart_logistics_margin"
+[0m23:54:06.001914 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.005 seconds
+[0m23:54:06.003639 [debug] [Thread-4 (]: SQL status: ALTER TABLE in 0.007 seconds
+[0m23:54:06.004887 [debug] [Thread-3 (]: SQL status: ALTER TABLE in 0.008 seconds
+[0m23:54:06.026058 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.032 seconds
+[0m23:54:06.078085 [debug] [Thread-4 (]: On model.agri_dwh.mart_volatility_analysis: COMMIT
+[0m23:54:06.087927 [debug] [Thread-1 (]: On model.agri_dwh.mart_data_quality_metrics: COMMIT
+[0m23:54:06.092710 [debug] [Thread-3 (]: On model.agri_dwh.mart_logistics_margin: COMMIT
+[0m23:54:06.096939 [debug] [Thread-2 (]: On model.agri_dwh.mart_kpi_global: COMMIT
+[0m23:54:06.098834 [debug] [Thread-4 (]: Using postgres connection "model.agri_dwh.mart_volatility_analysis"
+[0m23:54:06.100420 [debug] [Thread-1 (]: Using postgres connection "model.agri_dwh.mart_data_quality_metrics"
+[0m23:54:06.101879 [debug] [Thread-3 (]: Using postgres connection "model.agri_dwh.mart_logistics_margin"
+[0m23:54:06.104120 [debug] [Thread-2 (]: Using postgres connection "model.agri_dwh.mart_kpi_global"
+[0m23:54:06.105669 [debug] [Thread-4 (]: On model.agri_dwh.mart_volatility_analysis: COMMIT
+[0m23:54:06.108067 [debug] [Thread-1 (]: On model.agri_dwh.mart_data_quality_metrics: COMMIT
+[0m23:54:06.109756 [debug] [Thread-3 (]: On model.agri_dwh.mart_logistics_margin: COMMIT
+[0m23:54:06.111789 [debug] [Thread-2 (]: On model.agri_dwh.mart_kpi_global: COMMIT
+[0m23:54:06.118932 [debug] [Thread-4 (]: SQL status: COMMIT in 0.005 seconds
+[0m23:54:06.120648 [debug] [Thread-1 (]: SQL status: COMMIT in 0.007 seconds
+[0m23:54:06.144125 [debug] [Thread-3 (]: SQL status: COMMIT in 0.030 seconds
+[0m23:54:06.146019 [debug] [Thread-2 (]: SQL status: COMMIT in 0.031 seconds
+[0m23:54:06.153220 [debug] [Thread-4 (]: Applying DROP to: "agri_dwh"."mart"."mart_volatility_analysis__dbt_backup"
+[0m23:54:06.162177 [debug] [Thread-1 (]: Applying DROP to: "agri_dwh"."mart"."mart_data_quality_metrics__dbt_backup"
+[0m23:54:06.172652 [debug] [Thread-3 (]: Applying DROP to: "agri_dwh"."mart"."mart_logistics_margin__dbt_backup"
+[0m23:54:06.182618 [debug] [Thread-2 (]: Applying DROP to: "agri_dwh"."mart"."mart_kpi_global__dbt_backup"
+[0m23:54:06.211170 [debug] [Thread-4 (]: Using postgres connection "model.agri_dwh.mart_volatility_analysis"
+[0m23:54:06.214208 [debug] [Thread-1 (]: Using postgres connection "model.agri_dwh.mart_data_quality_metrics"
+[0m23:54:06.216517 [debug] [Thread-3 (]: Using postgres connection "model.agri_dwh.mart_logistics_margin"
+[0m23:54:06.219858 [debug] [Thread-2 (]: Using postgres connection "model.agri_dwh.mart_kpi_global"
+[0m23:54:06.221983 [debug] [Thread-4 (]: On model.agri_dwh.mart_volatility_analysis: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "model.agri_dwh.mart_volatility_analysis"} */
+drop view if exists "agri_dwh"."mart"."mart_volatility_analysis__dbt_backup" cascade
+[0m23:54:06.224056 [debug] [Thread-1 (]: On model.agri_dwh.mart_data_quality_metrics: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "model.agri_dwh.mart_data_quality_metrics"} */
+drop view if exists "agri_dwh"."mart"."mart_data_quality_metrics__dbt_backup" cascade
+[0m23:54:06.226815 [debug] [Thread-3 (]: On model.agri_dwh.mart_logistics_margin: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "model.agri_dwh.mart_logistics_margin"} */
+drop view if exists "agri_dwh"."mart"."mart_logistics_margin__dbt_backup" cascade
+[0m23:54:06.229674 [debug] [Thread-2 (]: On model.agri_dwh.mart_kpi_global: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "model.agri_dwh.mart_kpi_global"} */
+drop view if exists "agri_dwh"."mart"."mart_kpi_global__dbt_backup" cascade
+[0m23:54:06.235764 [debug] [Thread-2 (]: SQL status: DROP VIEW in 0.003 seconds
+[0m23:54:06.237414 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.005 seconds
+[0m23:54:06.238914 [debug] [Thread-3 (]: SQL status: DROP VIEW in 0.006 seconds
+[0m23:54:06.248005 [debug] [Thread-2 (]: On model.agri_dwh.mart_kpi_global: Close
+[0m23:54:06.249868 [debug] [Thread-4 (]: SQL status: DROP VIEW in 0.018 seconds
+[0m23:54:06.255821 [debug] [Thread-1 (]: On model.agri_dwh.mart_data_quality_metrics: Close
+[0m23:54:06.262766 [debug] [Thread-3 (]: On model.agri_dwh.mart_logistics_margin: Close
+[0m23:54:06.269728 [debug] [Thread-4 (]: On model.agri_dwh.mart_volatility_analysis: Close
+[0m23:54:06.285063 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'a5279a57-3fbe-4d6f-9d41-c13fb34d42eb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013AB2481550>]}
+[0m23:54:06.286759 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'a5279a57-3fbe-4d6f-9d41-c13fb34d42eb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013AB2705860>]}
+[0m23:54:06.293214 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'a5279a57-3fbe-4d6f-9d41-c13fb34d42eb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013AB2CB3250>]}
+[0m23:54:06.290215 [info ] [Thread-2 (]: 2 of 4 OK created sql view model mart.mart_kpi_global .......................... [[32mCREATE VIEW[0m in 0.91s]
+[0m23:54:06.295896 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'a5279a57-3fbe-4d6f-9d41-c13fb34d42eb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013AAFCD13B0>]}
+[0m23:54:06.305233 [debug] [Thread-2 (]: Finished running node model.agri_dwh.mart_kpi_global
+[0m23:54:06.299401 [info ] [Thread-3 (]: 3 of 4 OK created sql view model mart.mart_logistics_margin .................... [[32mCREATE VIEW[0m in 0.93s]
+[0m23:54:06.301896 [info ] [Thread-1 (]: 1 of 4 OK created sql view model mart.mart_data_quality_metrics ................ [[32mCREATE VIEW[0m in 0.93s]
+[0m23:54:06.315478 [debug] [Thread-3 (]: Finished running node model.agri_dwh.mart_logistics_margin
+[0m23:54:06.310454 [info ] [Thread-4 (]: 4 of 4 OK created sql view model mart.mart_volatility_analysis ................. [[32mCREATE VIEW[0m in 0.89s]
+[0m23:54:06.319846 [debug] [Thread-1 (]: Finished running node model.agri_dwh.mart_data_quality_metrics
+[0m23:54:06.324134 [debug] [Thread-4 (]: Finished running node model.agri_dwh.mart_volatility_analysis
+[0m23:54:06.332863 [debug] [MainThread]: On master: COMMIT
+[0m23:54:06.334499 [debug] [MainThread]: Using postgres connection "master"
+[0m23:54:06.335732 [debug] [MainThread]: On master: COMMIT
+[0m23:54:06.337671 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m23:54:06.398605 [debug] [MainThread]: SQL status: COMMIT in 0.061 seconds
+[0m23:54:06.399986 [debug] [MainThread]: On master: Close
+[0m23:54:06.402397 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m23:54:06.404126 [debug] [MainThread]: Connection 'list_agri_dwh' was properly closed.
+[0m23:54:06.405163 [debug] [MainThread]: Connection 'list_agri_dwh_raw' was properly closed.
+[0m23:54:06.405966 [debug] [MainThread]: Connection 'list_agri_dwh_mart' was properly closed.
+[0m23:54:06.407021 [debug] [MainThread]: Connection 'list_agri_dwh_stg' was properly closed.
+[0m23:54:06.408505 [debug] [MainThread]: Connection 'model.agri_dwh.mart_logistics_margin' was properly closed.
+[0m23:54:06.409655 [debug] [MainThread]: Connection 'model.agri_dwh.mart_data_quality_metrics' was properly closed.
+[0m23:54:06.411072 [debug] [MainThread]: Connection 'model.agri_dwh.mart_kpi_global' was properly closed.
+[0m23:54:06.411949 [debug] [MainThread]: Connection 'model.agri_dwh.mart_volatility_analysis' was properly closed.
+[0m23:54:06.412997 [info ] [MainThread]: 
+[0m23:54:06.414785 [info ] [MainThread]: Finished running 4 view models in 0 hours 0 minutes and 10.51 seconds (10.51s).
+[0m23:54:06.421431 [debug] [MainThread]: Command end result
+[0m23:54:06.553496 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\kba98\.gemini\antigravity\scratch\agri-dwh-foundation\target\manifest.json
+[0m23:54:06.562381 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\kba98\.gemini\antigravity\scratch\agri-dwh-foundation\target\semantic_manifest.json
+[0m23:54:06.590848 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\kba98\.gemini\antigravity\scratch\agri-dwh-foundation\target\run_results.json
+[0m23:54:06.592506 [info ] [MainThread]: 
+[0m23:54:06.594608 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m23:54:06.595872 [info ] [MainThread]: 
+[0m23:54:06.598091 [info ] [MainThread]: Done. PASS=4 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=4
+[0m23:54:06.603688 [debug] [MainThread]: Command `dbt run` succeeded at 23:54:06.603261 after 27.87 seconds
+[0m23:54:06.605051 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013AB0A8E040>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013AA9D6A200>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000013AB1EB4EF0>]}
+[0m23:54:06.606556 [debug] [MainThread]: Flushing usage events
+[0m23:54:08.954375 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:54:44.269708 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025E4151B620>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025E42973D90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025E42973B10>]}
+
+
+============================== 23:54:44.289793 | 53ae732b-64d3-44d8-9192-5f12701a63c6 ==============================
+[0m23:54:44.289793 [info ] [MainThread]: Running with dbt=1.11.2
+[0m23:54:44.292546 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\kba98\\.dbt', 'indirect_selection': 'eager', 'invocation_command': 'dbt run --select kpi_global volatility_analysis logistics_margin data_quality_metrics', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\kba98\\.gemini\\antigravity\\scratch\\agri-dwh-foundation\\logs'}
+[0m23:54:45.443849 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '53ae732b-64d3-44d8-9192-5f12701a63c6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025E41B9B100>]}
+[0m23:54:45.675170 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '53ae732b-64d3-44d8-9192-5f12701a63c6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025E3FFF5D00>]}
+[0m23:54:45.679081 [info ] [MainThread]: Registered adapter: postgres=1.10.0
+[0m23:54:46.402366 [debug] [MainThread]: checksum: 3d40d8bbe1bef07db1c24822f2dbfff8bc07f2a48ed4fe2658a40653aec0b54b, vars: {}, profile: , target: , version: 1.11.2
+[0m23:54:48.285151 [debug] [MainThread]: Partial parsing enabled: 4 files deleted, 4 files added, 0 files changed.
+[0m23:54:48.286158 [debug] [MainThread]: Partial parsing: added file: agri_dwh://models\marts\data_quality_metrics.sql
+[0m23:54:48.286832 [debug] [MainThread]: Partial parsing: added file: agri_dwh://models\marts\logistics_margin.sql
+[0m23:54:48.287454 [debug] [MainThread]: Partial parsing: added file: agri_dwh://models\marts\volatility_analysis.sql
+[0m23:54:48.287942 [debug] [MainThread]: Partial parsing: added file: agri_dwh://models\marts\kpi_global.sql
+[0m23:54:48.288386 [debug] [MainThread]: Partial parsing: deleted file: agri_dwh://models\marts\mart_volatility_analysis.sql
+[0m23:54:48.288753 [debug] [MainThread]: Partial parsing: deleted file: agri_dwh://models\marts\mart_logistics_margin.sql
+[0m23:54:48.289140 [debug] [MainThread]: Partial parsing: deleted file: agri_dwh://models\marts\mart_kpi_global.sql
+[0m23:54:48.289496 [debug] [MainThread]: Partial parsing: deleted file: agri_dwh://models\marts\mart_data_quality_metrics.sql
+[0m23:54:49.107396 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '53ae732b-64d3-44d8-9192-5f12701a63c6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025E43F95850>]}
+[0m23:54:49.280803 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\kba98\.gemini\antigravity\scratch\agri-dwh-foundation\target\manifest.json
+[0m23:54:49.285559 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\kba98\.gemini\antigravity\scratch\agri-dwh-foundation\target\semantic_manifest.json
+[0m23:54:49.382406 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '53ae732b-64d3-44d8-9192-5f12701a63c6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025E43D9FA70>]}
+[0m23:54:49.384080 [info ] [MainThread]: Found 11 models, 5 seeds, 10 data tests, 581 macros
+[0m23:54:49.385371 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '53ae732b-64d3-44d8-9192-5f12701a63c6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025E43D07BD0>]}
+[0m23:54:49.390136 [info ] [MainThread]: 
+[0m23:54:49.391116 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m23:54:49.392109 [info ] [MainThread]: 
+[0m23:54:49.394663 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m23:54:49.404291 [debug] [ThreadPool]: Acquiring new postgres connection 'list_agri_dwh'
+[0m23:54:49.564939 [debug] [ThreadPool]: Using postgres connection "list_agri_dwh"
+[0m23:54:49.565606 [debug] [ThreadPool]: On list_agri_dwh: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "connection_name": "list_agri_dwh"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m23:54:49.566213 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:54:49.679361 [debug] [ThreadPool]: SQL status: SELECT 9 in 0.113 seconds
+[0m23:54:49.682407 [debug] [ThreadPool]: On list_agri_dwh: Close
+[0m23:54:49.688055 [debug] [ThreadPool]: Acquiring new postgres connection 'list_agri_dwh_raw'
+[0m23:54:49.699354 [debug] [ThreadPool]: Acquiring new postgres connection 'list_agri_dwh_mart'
+[0m23:54:49.700985 [debug] [ThreadPool]: Using postgres connection "list_agri_dwh_raw"
+[0m23:54:49.705126 [debug] [ThreadPool]: Using postgres connection "list_agri_dwh_mart"
+[0m23:54:49.706334 [debug] [ThreadPool]: Acquiring new postgres connection 'list_agri_dwh_stg'
+[0m23:54:49.707418 [debug] [ThreadPool]: On list_agri_dwh_raw: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "connection_name": "list_agri_dwh_raw"} */
+select
+      'agri_dwh' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'raw'
+    union all
+    select
+      'agri_dwh' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'raw'
+    union all
+    select
+      'agri_dwh' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'raw'
+  
+[0m23:54:49.708441 [debug] [ThreadPool]: On list_agri_dwh_mart: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "connection_name": "list_agri_dwh_mart"} */
+select
+      'agri_dwh' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'mart'
+    union all
+    select
+      'agri_dwh' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'mart'
+    union all
+    select
+      'agri_dwh' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'mart'
+  
+[0m23:54:49.712822 [debug] [ThreadPool]: Using postgres connection "list_agri_dwh_stg"
+[0m23:54:49.714135 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:54:49.715448 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:54:49.716391 [debug] [ThreadPool]: On list_agri_dwh_stg: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "connection_name": "list_agri_dwh_stg"} */
+select
+      'agri_dwh' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'stg'
+    union all
+    select
+      'agri_dwh' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'stg'
+    union all
+    select
+      'agri_dwh' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'stg'
+  
+[0m23:54:49.718095 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:54:49.756632 [debug] [ThreadPool]: SQL status: SELECT 5 in 0.042 seconds
+[0m23:54:49.759975 [debug] [ThreadPool]: On list_agri_dwh_raw: ROLLBACK
+[0m23:54:49.762642 [debug] [ThreadPool]: On list_agri_dwh_raw: Close
+[0m23:54:49.785933 [debug] [ThreadPool]: SQL status: SELECT 3 in 0.068 seconds
+[0m23:54:49.789112 [debug] [ThreadPool]: On list_agri_dwh_stg: ROLLBACK
+[0m23:54:49.789879 [debug] [ThreadPool]: SQL status: SELECT 8 in 0.074 seconds
+[0m23:54:49.793621 [debug] [ThreadPool]: On list_agri_dwh_mart: ROLLBACK
+[0m23:54:49.794654 [debug] [ThreadPool]: On list_agri_dwh_stg: Close
+[0m23:54:49.798956 [debug] [ThreadPool]: On list_agri_dwh_mart: Close
+[0m23:54:49.817220 [debug] [MainThread]: Using postgres connection "master"
+[0m23:54:49.818486 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m23:54:49.819984 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:54:49.879030 [debug] [MainThread]: SQL status: SELECT 15 in 0.059 seconds
+[0m23:54:49.891821 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '53ae732b-64d3-44d8-9192-5f12701a63c6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025E43EDD570>]}
+[0m23:54:49.893739 [debug] [MainThread]: On master: ROLLBACK
+[0m23:54:49.896822 [debug] [MainThread]: On master: COMMIT
+[0m23:54:49.897741 [debug] [MainThread]: Using postgres connection "master"
+[0m23:54:49.898609 [debug] [MainThread]: On master: COMMIT
+[0m23:54:49.902496 [debug] [MainThread]: SQL status: COMMIT in 0.003 seconds
+[0m23:54:49.903433 [debug] [MainThread]: On master: Close
+[0m23:54:49.917571 [debug] [Thread-3 (]: Began running node model.agri_dwh.logistics_margin
+[0m23:54:49.935761 [debug] [Thread-2 (]: Began running node model.agri_dwh.kpi_global
+[0m23:54:49.944060 [debug] [Thread-4 (]: Began running node model.agri_dwh.volatility_analysis
+[0m23:54:49.962081 [debug] [Thread-1 (]: Began running node model.agri_dwh.data_quality_metrics
+[0m23:54:49.941047 [info ] [Thread-2 (]: 2 of 4 START sql view model mart.kpi_global .................................... [RUN]
+[0m23:54:49.965924 [debug] [Thread-2 (]: Acquiring new postgres connection 'model.agri_dwh.kpi_global'
+[0m23:54:49.968137 [debug] [Thread-2 (]: Began compiling node model.agri_dwh.kpi_global
+[0m23:54:49.942268 [info ] [Thread-3 (]: 3 of 4 START sql view model mart.logistics_margin .............................. [RUN]
+[0m23:54:49.990142 [debug] [Thread-2 (]: Writing injected SQL for node "model.agri_dwh.kpi_global"
+[0m23:54:49.992225 [debug] [Thread-3 (]: Acquiring new postgres connection 'model.agri_dwh.logistics_margin'
+[0m23:54:49.963957 [info ] [Thread-1 (]: 1 of 4 START sql view model mart.data_quality_metrics .......................... [RUN]
+[0m23:54:49.995189 [debug] [Thread-3 (]: Began compiling node model.agri_dwh.logistics_margin
+[0m23:54:49.996977 [debug] [Thread-1 (]: Acquiring new postgres connection 'model.agri_dwh.data_quality_metrics'
+[0m23:54:50.013915 [debug] [Thread-3 (]: Writing injected SQL for node "model.agri_dwh.logistics_margin"
+[0m23:54:49.966955 [info ] [Thread-4 (]: 4 of 4 START sql view model mart.volatility_analysis ........................... [RUN]
+[0m23:54:50.015477 [debug] [Thread-1 (]: Began compiling node model.agri_dwh.data_quality_metrics
+[0m23:54:50.016540 [debug] [Thread-2 (]: Began executing node model.agri_dwh.kpi_global
+[0m23:54:50.018544 [debug] [Thread-4 (]: Acquiring new postgres connection 'model.agri_dwh.volatility_analysis'
+[0m23:54:50.027233 [debug] [Thread-1 (]: Writing injected SQL for node "model.agri_dwh.data_quality_metrics"
+[0m23:54:50.077742 [debug] [Thread-4 (]: Began compiling node model.agri_dwh.volatility_analysis
+[0m23:54:50.100557 [debug] [Thread-3 (]: Began executing node model.agri_dwh.logistics_margin
+[0m23:54:50.114342 [debug] [Thread-2 (]: Writing runtime sql for node "model.agri_dwh.kpi_global"
+[0m23:54:50.123139 [debug] [Thread-4 (]: Writing injected SQL for node "model.agri_dwh.volatility_analysis"
+[0m23:54:50.133405 [debug] [Thread-3 (]: Writing runtime sql for node "model.agri_dwh.logistics_margin"
+[0m23:54:50.135355 [debug] [Thread-1 (]: Began executing node model.agri_dwh.data_quality_metrics
+[0m23:54:50.143696 [debug] [Thread-1 (]: Writing runtime sql for node "model.agri_dwh.data_quality_metrics"
+[0m23:54:50.147024 [debug] [Thread-4 (]: Began executing node model.agri_dwh.volatility_analysis
+[0m23:54:50.153353 [debug] [Thread-4 (]: Writing runtime sql for node "model.agri_dwh.volatility_analysis"
+[0m23:54:50.154350 [debug] [Thread-2 (]: Using postgres connection "model.agri_dwh.kpi_global"
+[0m23:54:50.156034 [debug] [Thread-2 (]: On model.agri_dwh.kpi_global: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "model.agri_dwh.kpi_global"} */
+
+  create view "agri_dwh"."mart"."kpi_global__dbt_tmp"
+    
+    
+  as (
+    
+
+with sales as (
+    select * from "agri_dwh"."mart"."fact_sales"
+),
+farms as (
+    select * from "agri_dwh"."mart"."dim_farm"
+)
+
+select
+    sum(revenue_fcfa) as total_revenue,
+    -- Marge brute simulée à 40% (Revenue - 60% coûts)
+    round((sum(revenue_fcfa) - sum(revenue_fcfa * 0.6)) / sum(revenue_fcfa) * 100, 2) as gross_margin_pct,
+    -- Rendement moyen (somme tonnes / somme hectares)
+    round(sum(quantity_tons) / nullif(sum(f.size_hectares), 0), 2) as avg_yield,
+    round(avg(sale_price_fcfa_per_kg), 0) as avg_market_price
+from sales s
+join farms f on s.farm_id = f.farm_id
+  );
+[0m23:54:50.157691 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m23:54:50.159580 [debug] [Thread-1 (]: Using postgres connection "model.agri_dwh.data_quality_metrics"
+[0m23:54:50.160650 [debug] [Thread-1 (]: On model.agri_dwh.data_quality_metrics: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "model.agri_dwh.data_quality_metrics"} */
+
+  create view "agri_dwh"."mart"."data_quality_metrics__dbt_tmp"
+    
+    
+  as (
+    
+
+with metrics as (
+    select
+        'fact_sales' as table_name,
+        count(*) as row_count,
+        (sum(case when sale_id is null then 1 else 0 end)::float / count(*)) * 100 as null_pct,
+        max(sale_date) as last_updated
+    from "agri_dwh"."mart"."fact_sales"
+    
+    union all
+    
+    select
+        'stg_market_prices',
+        count(*),
+        (sum(case when market_price_fcfa_per_kg is null then 1 else 0 end)::float / count(*)) * 100,
+        max(date)
+    from "agri_dwh"."stg"."stg_market_prices"
+
+    union all
+
+    select
+        'stg_weather',
+        count(*),
+        (sum(case when temperature_avg is null then 1 else 0 end)::float / count(*)) * 100,
+        max(date)
+    from "agri_dwh"."stg"."stg_weather"
+)
+
+select * from metrics
+  );
+[0m23:54:50.162030 [debug] [Thread-3 (]: Using postgres connection "model.agri_dwh.logistics_margin"
+[0m23:54:50.163257 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m23:54:50.165282 [debug] [Thread-3 (]: On model.agri_dwh.logistics_margin: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "model.agri_dwh.logistics_margin"} */
+
+  create view "agri_dwh"."mart"."logistics_margin__dbt_tmp"
+    
+    
+  as (
+    
+
+with sales as (
+    select * from "agri_dwh"."mart"."fact_sales"
+),
+farms as (
+    select * from "agri_dwh"."mart"."dim_farm"
+)
+
+select
+    f.region,
+    -- Coût logistique estimé variable selon la région
+    sum(
+        case 
+            when f.region = 'Nord' then s.revenue_fcfa * 0.20
+            when f.region = 'Ouest' then s.revenue_fcfa * 0.15
+            else s.revenue_fcfa * 0.10
+        end
+    ) as logistic_cost,
+    
+    -- Marge Nette = Rev - Coût Prod (60%) - Coût Logistique
+    sum(
+        s.revenue_fcfa 
+        - (s.revenue_fcfa * 0.60) 
+        - (
+            case 
+                when f.region = 'Nord' then s.revenue_fcfa * 0.20
+                when f.region = 'Ouest' then s.revenue_fcfa * 0.15
+                else s.revenue_fcfa * 0.10
+            end
+        )
+    ) as net_margin
+from sales s
+join farms f on s.farm_id = f.farm_id
+group by 1
+  );
+[0m23:54:50.166983 [debug] [Thread-4 (]: Using postgres connection "model.agri_dwh.volatility_analysis"
+[0m23:54:50.168908 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m23:54:50.170170 [debug] [Thread-4 (]: On model.agri_dwh.volatility_analysis: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "model.agri_dwh.volatility_analysis"} */
+
+  create view "agri_dwh"."mart"."volatility_analysis__dbt_tmp"
+    
+    
+  as (
+    
+
+with market as (
+    select * from "agri_dwh"."stg"."stg_market_prices"
+),
+crops as (
+    select * from "agri_dwh"."mart"."dim_crop"
+),
+sales as (
+    select * from "agri_dwh"."mart"."fact_sales"
+),
+weather as (
+    select * from "agri_dwh"."stg"."stg_weather"
+),
+farms as (
+    select * from "agri_dwh"."mart"."dim_farm"
+),
+
+volatility as (
+    select 
+        crop_id,
+        stddev(market_price_fcfa_per_kg) as price_stddev
+    from market
+    group by 1
+),
+
+correlations as (
+    select
+        s.crop_id,
+        -- Corrélation pluie vs rendement (rendement = qté / surface)
+        corr(w.rainfall_mm, s.quantity_tons / f.size_hectares) as weather_yield_corr
+    from sales s
+    join farms f on s.farm_id = f.farm_id
+    join weather w on f.region = w.region and s.sale_date = w.date
+    group by 1
+)
+
+select
+    c.crop_name as crop,
+    coalesce(v.price_stddev, 0) as price_stddev,
+    coalesce(corr.weather_yield_corr, 0) as weather_yield_corr,
+    case 
+        when v.price_stddev > 100 then 'High Risk'
+        when v.price_stddev > 50 then 'Medium Risk'
+        else 'Low Risk'
+    end as risk_category
+from crops c
+left join volatility v on c.crop_id = v.crop_id
+left join correlations corr on c.crop_id = corr.crop_id
+  );
+[0m23:54:50.172531 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m23:54:50.209552 [debug] [Thread-2 (]: SQL status: CREATE VIEW in 0.052 seconds
+[0m23:54:50.231111 [debug] [Thread-2 (]: Using postgres connection "model.agri_dwh.kpi_global"
+[0m23:54:50.232830 [debug] [Thread-2 (]: On model.agri_dwh.kpi_global: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "model.agri_dwh.kpi_global"} */
+alter table "agri_dwh"."mart"."kpi_global__dbt_tmp" rename to "kpi_global"
+[0m23:54:50.236315 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.002 seconds
+[0m23:54:50.267392 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.104 seconds
+[0m23:54:50.274397 [debug] [Thread-2 (]: On model.agri_dwh.kpi_global: COMMIT
+[0m23:54:50.268475 [debug] [Thread-4 (]: SQL status: CREATE VIEW in 0.096 seconds
+[0m23:54:50.282857 [debug] [Thread-1 (]: Using postgres connection "model.agri_dwh.data_quality_metrics"
+[0m23:54:50.283705 [debug] [Thread-3 (]: SQL status: CREATE VIEW in 0.115 seconds
+[0m23:54:50.284795 [debug] [Thread-2 (]: Using postgres connection "model.agri_dwh.kpi_global"
+[0m23:54:50.291076 [debug] [Thread-4 (]: Using postgres connection "model.agri_dwh.volatility_analysis"
+[0m23:54:50.292248 [debug] [Thread-1 (]: On model.agri_dwh.data_quality_metrics: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "model.agri_dwh.data_quality_metrics"} */
+alter table "agri_dwh"."mart"."data_quality_metrics__dbt_tmp" rename to "data_quality_metrics"
+[0m23:54:50.300815 [debug] [Thread-3 (]: Using postgres connection "model.agri_dwh.logistics_margin"
+[0m23:54:50.302117 [debug] [Thread-2 (]: On model.agri_dwh.kpi_global: COMMIT
+[0m23:54:50.303362 [debug] [Thread-4 (]: On model.agri_dwh.volatility_analysis: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "model.agri_dwh.volatility_analysis"} */
+alter table "agri_dwh"."mart"."volatility_analysis__dbt_tmp" rename to "volatility_analysis"
+[0m23:54:50.304748 [debug] [Thread-3 (]: On model.agri_dwh.logistics_margin: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "model.agri_dwh.logistics_margin"} */
+alter table "agri_dwh"."mart"."logistics_margin__dbt_tmp" rename to "logistics_margin"
+[0m23:54:50.307818 [debug] [Thread-4 (]: SQL status: ALTER TABLE in 0.002 seconds
+[0m23:54:50.308746 [debug] [Thread-3 (]: SQL status: ALTER TABLE in 0.003 seconds
+[0m23:54:50.310586 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.006 seconds
+[0m23:54:50.313253 [debug] [Thread-4 (]: On model.agri_dwh.volatility_analysis: COMMIT
+[0m23:54:50.315169 [debug] [Thread-3 (]: On model.agri_dwh.logistics_margin: COMMIT
+[0m23:54:50.316964 [debug] [Thread-1 (]: On model.agri_dwh.data_quality_metrics: COMMIT
+[0m23:54:50.317999 [debug] [Thread-4 (]: Using postgres connection "model.agri_dwh.volatility_analysis"
+[0m23:54:50.318866 [debug] [Thread-3 (]: Using postgres connection "model.agri_dwh.logistics_margin"
+[0m23:54:50.319684 [debug] [Thread-1 (]: Using postgres connection "model.agri_dwh.data_quality_metrics"
+[0m23:54:50.320461 [debug] [Thread-4 (]: On model.agri_dwh.volatility_analysis: COMMIT
+[0m23:54:50.321334 [debug] [Thread-2 (]: SQL status: COMMIT in 0.016 seconds
+[0m23:54:50.322124 [debug] [Thread-3 (]: On model.agri_dwh.logistics_margin: COMMIT
+[0m23:54:50.323117 [debug] [Thread-1 (]: On model.agri_dwh.data_quality_metrics: COMMIT
+[0m23:54:50.336774 [debug] [Thread-2 (]: Applying DROP to: "agri_dwh"."mart"."kpi_global__dbt_backup"
+[0m23:54:50.337950 [debug] [Thread-4 (]: SQL status: COMMIT in 0.014 seconds
+[0m23:54:50.350288 [debug] [Thread-2 (]: Using postgres connection "model.agri_dwh.kpi_global"
+[0m23:54:50.351043 [debug] [Thread-1 (]: SQL status: COMMIT in 0.012 seconds
+[0m23:54:50.351661 [debug] [Thread-3 (]: SQL status: COMMIT in 0.013 seconds
+[0m23:54:50.355375 [debug] [Thread-4 (]: Applying DROP to: "agri_dwh"."mart"."volatility_analysis__dbt_backup"
+[0m23:54:50.356379 [debug] [Thread-2 (]: On model.agri_dwh.kpi_global: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "model.agri_dwh.kpi_global"} */
+drop view if exists "agri_dwh"."mart"."kpi_global__dbt_backup" cascade
+[0m23:54:50.362813 [debug] [Thread-1 (]: Applying DROP to: "agri_dwh"."mart"."data_quality_metrics__dbt_backup"
+[0m23:54:50.367423 [debug] [Thread-3 (]: Applying DROP to: "agri_dwh"."mart"."logistics_margin__dbt_backup"
+[0m23:54:50.369072 [debug] [Thread-4 (]: Using postgres connection "model.agri_dwh.volatility_analysis"
+[0m23:54:50.370526 [debug] [Thread-1 (]: Using postgres connection "model.agri_dwh.data_quality_metrics"
+[0m23:54:50.371671 [debug] [Thread-2 (]: SQL status: DROP VIEW in 0.002 seconds
+[0m23:54:50.372822 [debug] [Thread-3 (]: Using postgres connection "model.agri_dwh.logistics_margin"
+[0m23:54:50.373628 [debug] [Thread-4 (]: On model.agri_dwh.volatility_analysis: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "model.agri_dwh.volatility_analysis"} */
+drop view if exists "agri_dwh"."mart"."volatility_analysis__dbt_backup" cascade
+[0m23:54:50.374373 [debug] [Thread-1 (]: On model.agri_dwh.data_quality_metrics: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "model.agri_dwh.data_quality_metrics"} */
+drop view if exists "agri_dwh"."mart"."data_quality_metrics__dbt_backup" cascade
+[0m23:54:50.378760 [debug] [Thread-2 (]: On model.agri_dwh.kpi_global: Close
+[0m23:54:50.379597 [debug] [Thread-3 (]: On model.agri_dwh.logistics_margin: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "model.agri_dwh.logistics_margin"} */
+drop view if exists "agri_dwh"."mart"."logistics_margin__dbt_backup" cascade
+[0m23:54:50.384316 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.004 seconds
+[0m23:54:50.385302 [debug] [Thread-3 (]: SQL status: DROP VIEW in 0.005 seconds
+[0m23:54:50.385956 [debug] [Thread-4 (]: SQL status: DROP VIEW in 0.006 seconds
+[0m23:54:50.388904 [debug] [Thread-1 (]: On model.agri_dwh.data_quality_metrics: Close
+[0m23:54:50.391486 [debug] [Thread-3 (]: On model.agri_dwh.logistics_margin: Close
+[0m23:54:50.396113 [debug] [Thread-4 (]: On model.agri_dwh.volatility_analysis: Close
+[0m23:54:50.401027 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '53ae732b-64d3-44d8-9192-5f12701a63c6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025E442B2B10>]}
+[0m23:54:50.402315 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '53ae732b-64d3-44d8-9192-5f12701a63c6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025E445E9860>]}
+[0m23:54:50.403758 [debug] [Thread-3 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '53ae732b-64d3-44d8-9192-5f12701a63c6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025E445E8050>]}
+[0m23:54:50.406344 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '53ae732b-64d3-44d8-9192-5f12701a63c6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025E41C113B0>]}
+[0m23:54:50.405652 [info ] [Thread-2 (]: 2 of 4 OK created sql view model mart.kpi_global ............................... [[32mCREATE VIEW[0m in 0.42s]
+[0m23:54:50.407858 [info ] [Thread-1 (]: 1 of 4 OK created sql view model mart.data_quality_metrics ..................... [[32mCREATE VIEW[0m in 0.40s]
+[0m23:54:50.410184 [info ] [Thread-3 (]: 3 of 4 OK created sql view model mart.logistics_margin ......................... [[32mCREATE VIEW[0m in 0.41s]
+[0m23:54:50.414506 [debug] [Thread-2 (]: Finished running node model.agri_dwh.kpi_global
+[0m23:54:50.412187 [info ] [Thread-4 (]: 4 of 4 OK created sql view model mart.volatility_analysis ...................... [[32mCREATE VIEW[0m in 0.38s]
+[0m23:54:50.416364 [debug] [Thread-1 (]: Finished running node model.agri_dwh.data_quality_metrics
+[0m23:54:50.418105 [debug] [Thread-3 (]: Finished running node model.agri_dwh.logistics_margin
+[0m23:54:50.419984 [debug] [Thread-4 (]: Finished running node model.agri_dwh.volatility_analysis
+[0m23:54:50.423382 [debug] [MainThread]: On master: COMMIT
+[0m23:54:50.425240 [debug] [MainThread]: Using postgres connection "master"
+[0m23:54:50.427223 [debug] [MainThread]: On master: COMMIT
+[0m23:54:50.428587 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m23:54:50.455524 [debug] [MainThread]: SQL status: COMMIT in 0.027 seconds
+[0m23:54:50.456220 [debug] [MainThread]: On master: Close
+[0m23:54:50.457471 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m23:54:50.458296 [debug] [MainThread]: Connection 'list_agri_dwh' was properly closed.
+[0m23:54:50.458738 [debug] [MainThread]: Connection 'list_agri_dwh_raw' was properly closed.
+[0m23:54:50.459750 [debug] [MainThread]: Connection 'list_agri_dwh_mart' was properly closed.
+[0m23:54:50.461100 [debug] [MainThread]: Connection 'list_agri_dwh_stg' was properly closed.
+[0m23:54:50.461768 [debug] [MainThread]: Connection 'model.agri_dwh.kpi_global' was properly closed.
+[0m23:54:50.462259 [debug] [MainThread]: Connection 'model.agri_dwh.logistics_margin' was properly closed.
+[0m23:54:50.462711 [debug] [MainThread]: Connection 'model.agri_dwh.data_quality_metrics' was properly closed.
+[0m23:54:50.463167 [debug] [MainThread]: Connection 'model.agri_dwh.volatility_analysis' was properly closed.
+[0m23:54:50.463772 [info ] [MainThread]: 
+[0m23:54:50.464663 [info ] [MainThread]: Finished running 4 view models in 0 hours 0 minutes and 1.07 seconds (1.07s).
+[0m23:54:50.467845 [debug] [MainThread]: Command end result
+[0m23:54:50.554432 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\kba98\.gemini\antigravity\scratch\agri-dwh-foundation\target\manifest.json
+[0m23:54:50.561951 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\kba98\.gemini\antigravity\scratch\agri-dwh-foundation\target\semantic_manifest.json
+[0m23:54:50.581924 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\kba98\.gemini\antigravity\scratch\agri-dwh-foundation\target\run_results.json
+[0m23:54:50.583026 [info ] [MainThread]: 
+[0m23:54:50.584864 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m23:54:50.586498 [info ] [MainThread]: 
+[0m23:54:50.588519 [info ] [MainThread]: Done. PASS=4 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=4
+[0m23:54:50.592220 [debug] [MainThread]: Command `dbt run` succeeded at 23:54:50.591696 after 7.17 seconds
+[0m23:54:50.594562 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025E429CE040>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025E3BBCA200>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000025E43CBD3D0>]}
+[0m23:54:50.595874 [debug] [MainThread]: Flushing usage events
+[0m23:54:52.103132 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:43:50.889953 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F7F4BFB620>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F7F605BD90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F7F605BB10>]}
+
+
+============================== 14:43:50.900102 | 90581e88-ead9-41ea-931e-155a0100b0f8 ==============================
+[0m14:43:50.900102 [info ] [MainThread]: Running with dbt=1.11.2
+[0m14:43:50.901759 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\kba98\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt run --select kpi_monthly logistics_margin', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\kba98\\.gemini\\antigravity\\scratch\\agri-dwh-foundation\\logs'}
+[0m14:43:51.499227 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '90581e88-ead9-41ea-931e-155a0100b0f8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F7F527B100>]}
+[0m14:43:51.644917 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '90581e88-ead9-41ea-931e-155a0100b0f8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F7F36D5D00>]}
+[0m14:43:51.647321 [info ] [MainThread]: Registered adapter: postgres=1.10.0
+[0m14:43:52.311344 [debug] [MainThread]: checksum: 3d40d8bbe1bef07db1c24822f2dbfff8bc07f2a48ed4fe2658a40653aec0b54b, vars: {}, profile: , target: , version: 1.11.2
+[0m14:43:52.766372 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 1 files added, 1 files changed.
+[0m14:43:52.767044 [debug] [MainThread]: Partial parsing: added file: agri_dwh://models\marts\kpi_monthly.sql
+[0m14:43:52.767535 [debug] [MainThread]: Partial parsing: updated file: agri_dwh://models\marts\logistics_margin.sql
+[0m14:43:53.439610 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '90581e88-ead9-41ea-931e-155a0100b0f8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F7F7615850>]}
+[0m14:43:53.587054 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\kba98\.gemini\antigravity\scratch\agri-dwh-foundation\target\manifest.json
+[0m14:43:53.593418 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\kba98\.gemini\antigravity\scratch\agri-dwh-foundation\target\semantic_manifest.json
+[0m14:43:53.720548 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '90581e88-ead9-41ea-931e-155a0100b0f8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F7F741FA70>]}
+[0m14:43:53.722722 [info ] [MainThread]: Found 12 models, 5 seeds, 10 data tests, 581 macros
+[0m14:43:53.724968 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '90581e88-ead9-41ea-931e-155a0100b0f8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F7F73866D0>]}
+[0m14:43:53.732150 [info ] [MainThread]: 
+[0m14:43:53.734067 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m14:43:53.736766 [info ] [MainThread]: 
+[0m14:43:53.738824 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m14:43:53.757931 [debug] [ThreadPool]: Acquiring new postgres connection 'list_agri_dwh'
+[0m14:43:54.192090 [debug] [ThreadPool]: Using postgres connection "list_agri_dwh"
+[0m14:43:54.192700 [debug] [ThreadPool]: On list_agri_dwh: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "connection_name": "list_agri_dwh"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m14:43:54.193131 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:43:54.270822 [debug] [ThreadPool]: SQL status: SELECT 9 in 0.078 seconds
+[0m14:43:54.273169 [debug] [ThreadPool]: On list_agri_dwh: Close
+[0m14:43:54.279401 [debug] [ThreadPool]: Acquiring new postgres connection 'list_agri_dwh_raw'
+[0m14:43:54.289618 [debug] [ThreadPool]: Using postgres connection "list_agri_dwh_raw"
+[0m14:43:54.290595 [debug] [ThreadPool]: Acquiring new postgres connection 'list_agri_dwh_stg'
+[0m14:43:54.291247 [debug] [ThreadPool]: On list_agri_dwh_raw: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "connection_name": "list_agri_dwh_raw"} */
+select
+      'agri_dwh' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'raw'
+    union all
+    select
+      'agri_dwh' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'raw'
+    union all
+    select
+      'agri_dwh' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'raw'
+  
+[0m14:43:54.294488 [debug] [ThreadPool]: Using postgres connection "list_agri_dwh_stg"
+[0m14:43:54.295477 [debug] [ThreadPool]: Acquiring new postgres connection 'list_agri_dwh_mart'
+[0m14:43:54.296071 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:43:54.296737 [debug] [ThreadPool]: On list_agri_dwh_stg: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "connection_name": "list_agri_dwh_stg"} */
+select
+      'agri_dwh' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'stg'
+    union all
+    select
+      'agri_dwh' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'stg'
+    union all
+    select
+      'agri_dwh' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'stg'
+  
+[0m14:43:54.299132 [debug] [ThreadPool]: Using postgres connection "list_agri_dwh_mart"
+[0m14:43:54.300021 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:43:54.300621 [debug] [ThreadPool]: On list_agri_dwh_mart: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "connection_name": "list_agri_dwh_mart"} */
+select
+      'agri_dwh' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'mart'
+    union all
+    select
+      'agri_dwh' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'mart'
+    union all
+    select
+      'agri_dwh' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'mart'
+  
+[0m14:43:54.301653 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:43:54.353882 [debug] [ThreadPool]: SQL status: SELECT 3 in 0.054 seconds
+[0m14:43:54.355837 [debug] [ThreadPool]: On list_agri_dwh_stg: ROLLBACK
+[0m14:43:54.356361 [debug] [ThreadPool]: SQL status: SELECT 5 in 0.060 seconds
+[0m14:43:54.356904 [debug] [ThreadPool]: SQL status: SELECT 12 in 0.055 seconds
+[0m14:43:54.359128 [debug] [ThreadPool]: On list_agri_dwh_raw: ROLLBACK
+[0m14:43:54.359775 [debug] [ThreadPool]: On list_agri_dwh_stg: Close
+[0m14:43:54.361834 [debug] [ThreadPool]: On list_agri_dwh_mart: ROLLBACK
+[0m14:43:54.364196 [debug] [ThreadPool]: On list_agri_dwh_mart: Close
+[0m14:43:54.364621 [debug] [ThreadPool]: On list_agri_dwh_raw: Close
+[0m14:43:54.381972 [debug] [MainThread]: Using postgres connection "master"
+[0m14:43:54.382858 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m14:43:54.383515 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m14:43:54.444135 [debug] [MainThread]: SQL status: SELECT 27 in 0.061 seconds
+[0m14:43:54.457934 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '90581e88-ead9-41ea-931e-155a0100b0f8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F7F79917E0>]}
+[0m14:43:54.458966 [debug] [MainThread]: On master: ROLLBACK
+[0m14:43:54.461149 [debug] [MainThread]: On master: COMMIT
+[0m14:43:54.461945 [debug] [MainThread]: Using postgres connection "master"
+[0m14:43:54.462618 [debug] [MainThread]: On master: COMMIT
+[0m14:43:54.465092 [debug] [MainThread]: SQL status: COMMIT in 0.002 seconds
+[0m14:43:54.465834 [debug] [MainThread]: On master: Close
+[0m14:43:54.477526 [debug] [Thread-1 (]: Began running node model.agri_dwh.kpi_monthly
+[0m14:43:54.478876 [debug] [Thread-2 (]: Began running node model.agri_dwh.logistics_margin
+[0m14:43:54.480239 [info ] [Thread-1 (]: 1 of 2 START sql view model mart.kpi_monthly ................................... [RUN]
+[0m14:43:54.483528 [debug] [Thread-1 (]: Acquiring new postgres connection 'model.agri_dwh.kpi_monthly'
+[0m14:43:54.481485 [info ] [Thread-2 (]: 2 of 2 START sql view model mart.logistics_margin .............................. [RUN]
+[0m14:43:54.485012 [debug] [Thread-1 (]: Began compiling node model.agri_dwh.kpi_monthly
+[0m14:43:54.486569 [debug] [Thread-2 (]: Acquiring new postgres connection 'model.agri_dwh.logistics_margin'
+[0m14:43:54.498849 [debug] [Thread-1 (]: Writing injected SQL for node "model.agri_dwh.kpi_monthly"
+[0m14:43:54.499612 [debug] [Thread-2 (]: Began compiling node model.agri_dwh.logistics_margin
+[0m14:43:54.507560 [debug] [Thread-2 (]: Writing injected SQL for node "model.agri_dwh.logistics_margin"
+[0m14:43:54.509696 [debug] [Thread-1 (]: Began executing node model.agri_dwh.kpi_monthly
+[0m14:43:54.510348 [debug] [Thread-2 (]: Began executing node model.agri_dwh.logistics_margin
+[0m14:43:54.587390 [debug] [Thread-2 (]: Writing runtime sql for node "model.agri_dwh.logistics_margin"
+[0m14:43:54.601977 [debug] [Thread-1 (]: Writing runtime sql for node "model.agri_dwh.kpi_monthly"
+[0m14:43:54.607302 [debug] [Thread-2 (]: Using postgres connection "model.agri_dwh.logistics_margin"
+[0m14:43:54.608854 [debug] [Thread-1 (]: Using postgres connection "model.agri_dwh.kpi_monthly"
+[0m14:43:54.610103 [debug] [Thread-2 (]: On model.agri_dwh.logistics_margin: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "model.agri_dwh.logistics_margin"} */
+
+  create view "agri_dwh"."mart"."logistics_margin__dbt_tmp"
+    
+    
+  as (
+    
+
+with sales as (
+    select * from "agri_dwh"."mart"."fact_sales"
+),
+farms as (
+    select * from "agri_dwh"."mart"."dim_farm"
+)
+
+select
+    f.region,
+    -- Coût logistique estimé variable selon la région
+    sum(
+        case 
+            when f.region = 'Nord' then s.revenue_fcfa * 0.20
+            when f.region = 'Ouest' then s.revenue_fcfa * 0.15
+            else s.revenue_fcfa * 0.10
+        end
+    ) as logistic_cost,
+    
+    -- Marge Nette = Rev - Coût Prod (60%) - Coût Logistique
+    sum(
+        s.revenue_fcfa 
+        - (s.revenue_fcfa * 0.60) 
+        - (
+            case 
+                when f.region = 'Nord' then s.revenue_fcfa * 0.20
+                when f.region = 'Ouest' then s.revenue_fcfa * 0.15
+                else s.revenue_fcfa * 0.10
+            end
+        )
+    ) as net_margin
+from sales s
+join farms f on s.farm_id = f.farm_id
+group by 1
+order by net_margin desc
+  );
+[0m14:43:54.611340 [debug] [Thread-1 (]: On model.agri_dwh.kpi_monthly: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "model.agri_dwh.kpi_monthly"} */
+
+  create view "agri_dwh"."mart"."kpi_monthly__dbt_tmp"
+    
+    
+  as (
+    
+
+with sales as (
+    select * from "agri_dwh"."mart"."fact_sales"
+),
+farms as (
+    select * from "agri_dwh"."mart"."dim_farm"
+)
+
+select
+    date_trunc('month', sale_date)::date as month,
+    sum(revenue_fcfa) as total_revenue,
+    -- Marge brute simulée à 40%
+    round((sum(revenue_fcfa) - sum(revenue_fcfa * 0.6)) / sum(revenue_fcfa) * 100, 2) as gross_margin_pct,
+    -- Rendement global
+    round(sum(quantity_tons) / nullif(sum(f.size_hectares), 0), 2) as avg_yield,
+    -- Prix moyen
+    round(avg(sale_price_fcfa_per_kg), 0) as avg_market_price
+from sales s
+join farms f on s.farm_id = f.farm_id
+group by 1
+order by 1
+  );
+[0m14:43:54.612823 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m14:43:54.614273 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m14:43:54.705677 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.091 seconds
+[0m14:43:54.706722 [debug] [Thread-2 (]: SQL status: CREATE VIEW in 0.094 seconds
+[0m14:43:54.720497 [debug] [Thread-1 (]: Using postgres connection "model.agri_dwh.kpi_monthly"
+[0m14:43:54.729882 [debug] [Thread-2 (]: Using postgres connection "model.agri_dwh.logistics_margin"
+[0m14:43:54.731159 [debug] [Thread-1 (]: On model.agri_dwh.kpi_monthly: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "model.agri_dwh.kpi_monthly"} */
+alter table "agri_dwh"."mart"."kpi_monthly__dbt_tmp" rename to "kpi_monthly"
+[0m14:43:54.732385 [debug] [Thread-2 (]: On model.agri_dwh.logistics_margin: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "model.agri_dwh.logistics_margin"} */
+alter table "agri_dwh"."mart"."logistics_margin" rename to "logistics_margin__dbt_backup"
+[0m14:43:54.737886 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.004 seconds
+[0m14:43:54.764333 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.031 seconds
+[0m14:43:54.767049 [debug] [Thread-1 (]: On model.agri_dwh.kpi_monthly: COMMIT
+[0m14:43:54.771366 [debug] [Thread-2 (]: Using postgres connection "model.agri_dwh.logistics_margin"
+[0m14:43:54.772117 [debug] [Thread-1 (]: Using postgres connection "model.agri_dwh.kpi_monthly"
+[0m14:43:54.772887 [debug] [Thread-2 (]: On model.agri_dwh.logistics_margin: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "model.agri_dwh.logistics_margin"} */
+alter table "agri_dwh"."mart"."logistics_margin__dbt_tmp" rename to "logistics_margin"
+[0m14:43:54.773657 [debug] [Thread-1 (]: On model.agri_dwh.kpi_monthly: COMMIT
+[0m14:43:54.776224 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.002 seconds
+[0m14:43:54.783315 [debug] [Thread-2 (]: On model.agri_dwh.logistics_margin: COMMIT
+[0m14:43:54.783912 [debug] [Thread-2 (]: Using postgres connection "model.agri_dwh.logistics_margin"
+[0m14:43:54.784431 [debug] [Thread-2 (]: On model.agri_dwh.logistics_margin: COMMIT
+[0m14:43:55.350082 [debug] [Thread-2 (]: SQL status: COMMIT in 0.565 seconds
+[0m14:43:55.351305 [debug] [Thread-1 (]: SQL status: COMMIT in 0.577 seconds
+[0m14:43:55.368542 [debug] [Thread-2 (]: Applying DROP to: "agri_dwh"."mart"."logistics_margin__dbt_backup"
+[0m14:43:55.374542 [debug] [Thread-1 (]: Applying DROP to: "agri_dwh"."mart"."kpi_monthly__dbt_backup"
+[0m14:43:55.389102 [debug] [Thread-2 (]: Using postgres connection "model.agri_dwh.logistics_margin"
+[0m14:43:55.390723 [debug] [Thread-1 (]: Using postgres connection "model.agri_dwh.kpi_monthly"
+[0m14:43:55.391875 [debug] [Thread-2 (]: On model.agri_dwh.logistics_margin: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "model.agri_dwh.logistics_margin"} */
+drop view if exists "agri_dwh"."mart"."logistics_margin__dbt_backup" cascade
+[0m14:43:55.393050 [debug] [Thread-1 (]: On model.agri_dwh.kpi_monthly: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "model.agri_dwh.kpi_monthly"} */
+drop view if exists "agri_dwh"."mart"."kpi_monthly__dbt_backup" cascade
+[0m14:43:55.399501 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.005 seconds
+[0m14:43:55.404433 [debug] [Thread-1 (]: On model.agri_dwh.kpi_monthly: Close
+[0m14:43:55.410058 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '90581e88-ead9-41ea-931e-155a0100b0f8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F7F7936690>]}
+[0m14:43:55.412145 [info ] [Thread-1 (]: 1 of 2 OK created sql view model mart.kpi_monthly .............................. [[32mCREATE VIEW[0m in 0.92s]
+[0m14:43:55.414486 [debug] [Thread-1 (]: Finished running node model.agri_dwh.kpi_monthly
+[0m14:43:55.439656 [debug] [Thread-2 (]: SQL status: DROP VIEW in 0.046 seconds
+[0m14:43:55.444030 [debug] [Thread-2 (]: On model.agri_dwh.logistics_margin: Close
+[0m14:43:55.446040 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '90581e88-ead9-41ea-931e-155a0100b0f8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F7F7C781B0>]}
+[0m14:43:55.447936 [info ] [Thread-2 (]: 2 of 2 OK created sql view model mart.logistics_margin ......................... [[32mCREATE VIEW[0m in 0.96s]
+[0m14:43:55.451193 [debug] [Thread-2 (]: Finished running node model.agri_dwh.logistics_margin
+[0m14:43:55.458125 [debug] [MainThread]: On master: COMMIT
+[0m14:43:55.459394 [debug] [MainThread]: Using postgres connection "master"
+[0m14:43:55.460576 [debug] [MainThread]: On master: COMMIT
+[0m14:43:55.461591 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m14:43:55.519076 [debug] [MainThread]: SQL status: COMMIT in 0.057 seconds
+[0m14:43:55.522059 [debug] [MainThread]: On master: Close
+[0m14:43:55.523936 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m14:43:55.525949 [debug] [MainThread]: Connection 'list_agri_dwh' was properly closed.
+[0m14:43:55.526961 [debug] [MainThread]: Connection 'list_agri_dwh_raw' was properly closed.
+[0m14:43:55.528933 [debug] [MainThread]: Connection 'list_agri_dwh_stg' was properly closed.
+[0m14:43:55.529926 [debug] [MainThread]: Connection 'list_agri_dwh_mart' was properly closed.
+[0m14:43:55.530746 [debug] [MainThread]: Connection 'model.agri_dwh.kpi_monthly' was properly closed.
+[0m14:43:55.531935 [debug] [MainThread]: Connection 'model.agri_dwh.logistics_margin' was properly closed.
+[0m14:43:55.533101 [info ] [MainThread]: 
+[0m14:43:55.546077 [info ] [MainThread]: Finished running 2 view models in 0 hours 0 minutes and 1.79 seconds (1.79s).
+[0m14:43:55.554394 [debug] [MainThread]: Command end result
+[0m14:43:55.751714 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\kba98\.gemini\antigravity\scratch\agri-dwh-foundation\target\manifest.json
+[0m14:43:55.757447 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\kba98\.gemini\antigravity\scratch\agri-dwh-foundation\target\semantic_manifest.json
+[0m14:43:55.785028 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\kba98\.gemini\antigravity\scratch\agri-dwh-foundation\target\run_results.json
+[0m14:43:55.785930 [info ] [MainThread]: 
+[0m14:43:55.787546 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m14:43:55.789055 [info ] [MainThread]: 
+[0m14:43:55.790453 [info ] [MainThread]: Done. PASS=2 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=2
+[0m14:43:55.795516 [debug] [MainThread]: Command `dbt run` succeeded at 14:43:55.794156 after 5.17 seconds
+[0m14:43:55.797108 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F7F72A8CD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F7F77B1760>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F7F72CB6D0>]}
+[0m14:43:55.798260 [debug] [MainThread]: Flushing usage events
+[0m14:43:57.298279 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:59:06.211210 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E06721B620>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E068663D90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E068663B10>]}
+
+
+============================== 14:59:06.228109 | a0e839fd-3216-4805-ba9b-3e164837c65e ==============================
+[0m14:59:06.228109 [info ] [MainThread]: Running with dbt=1.11.2
+[0m14:59:06.239404 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\kba98\\.dbt', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt run --select mart', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\kba98\\.gemini\\antigravity\\scratch\\agri-dwh-foundation\\logs'}
+[0m14:59:08.661778 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'a0e839fd-3216-4805-ba9b-3e164837c65e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E067893100>]}
+[0m14:59:08.776903 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'a0e839fd-3216-4805-ba9b-3e164837c65e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E065CF5D00>]}
+[0m14:59:08.779693 [info ] [MainThread]: Registered adapter: postgres=1.10.0
+[0m14:59:09.516709 [debug] [MainThread]: checksum: 3d40d8bbe1bef07db1c24822f2dbfff8bc07f2a48ed4fe2658a40653aec0b54b, vars: {}, profile: , target: , version: 1.11.2
+[0m14:59:13.747892 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 1 files added, 2 files changed.
+[0m14:59:13.748583 [debug] [MainThread]: Partial parsing: added file: agri_dwh://tests\assert_positive_logistics_margin.sql
+[0m14:59:13.749373 [debug] [MainThread]: Partial parsing: updated file: agri_dwh://models\marts\schema.yml
+[0m14:59:13.750245 [debug] [MainThread]: Partial parsing: updated file: agri_dwh://models\marts\kpi_monthly.sql
+[0m14:59:14.407556 [warn ] [MainThread]: [[33mWARNING[0m][MissingArgumentsPropertyInGenericTestDeprecation]: Deprecated
+functionality
+Found top-level arguments to test `accepted_values` defined on
+'volatility_analysis' in package 'agri_dwh' (models\marts\schema.yml). Arguments
+to generic tests should be nested under the `arguments` property.
+[0m14:59:14.408462 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': 'a0e839fd-3216-4805-ba9b-3e164837c65e', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E068650950>]}
+[0m14:59:14.660665 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'a0e839fd-3216-4805-ba9b-3e164837c65e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E069DBE300>]}
+[0m14:59:14.773818 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\kba98\.gemini\antigravity\scratch\agri-dwh-foundation\target\manifest.json
+[0m14:59:14.819836 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\kba98\.gemini\antigravity\scratch\agri-dwh-foundation\target\semantic_manifest.json
+[0m14:59:14.893395 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'a0e839fd-3216-4805-ba9b-3e164837c65e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E0699B7BD0>]}
+[0m14:59:14.894411 [info ] [MainThread]: Found 12 models, 5 seeds, 14 data tests, 581 macros
+[0m14:59:14.895547 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'a0e839fd-3216-4805-ba9b-3e164837c65e', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E06A0176C0>]}
+[0m14:59:14.897309 [warn ] [MainThread]: The selection criterion 'mart' does not match any enabled nodes
+[0m14:59:14.900705 [warn ] [MainThread]: Nothing to do. Try checking your model configs and model specification args
+[0m14:59:14.902275 [debug] [MainThread]: Command end result
+[0m14:59:14.939776 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\kba98\.gemini\antigravity\scratch\agri-dwh-foundation\target\manifest.json
+[0m14:59:14.942766 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\kba98\.gemini\antigravity\scratch\agri-dwh-foundation\target\semantic_manifest.json
+[0m14:59:14.947027 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\kba98\.gemini\antigravity\scratch\agri-dwh-foundation\target\run_results.json
+[0m14:59:14.947702 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- MissingArgumentsPropertyInGenericTestDeprecation: 1 occurrence
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m14:59:14.949361 [debug] [MainThread]: Command `dbt run` succeeded at 14:59:14.949088 after 9.12 seconds
+[0m14:59:14.950187 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E06854A750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E06A19CEC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E06A19CD60>]}
+[0m14:59:14.950891 [debug] [MainThread]: Flushing usage events
+[0m14:59:15.954184 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:59:19.533806 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018D02E2B620>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018D04287D90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018D04287B10>]}
+
+
+============================== 14:59:19.540613 | 32b8f959-ce87-44fe-8fe9-c508bab9d3f9 ==============================
+[0m14:59:19.540613 [info ] [MainThread]: Running with dbt=1.11.2
+[0m14:59:19.541543 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\kba98\\.dbt', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt test', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\kba98\\.gemini\\antigravity\\scratch\\agri-dwh-foundation\\logs'}
+[0m14:59:19.863191 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '32b8f959-ce87-44fe-8fe9-c508bab9d3f9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018D034AB100>]}
+[0m14:59:20.015393 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '32b8f959-ce87-44fe-8fe9-c508bab9d3f9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018D01905D00>]}
+[0m14:59:20.017566 [info ] [MainThread]: Registered adapter: postgres=1.10.0
+[0m14:59:20.372124 [debug] [MainThread]: checksum: 3d40d8bbe1bef07db1c24822f2dbfff8bc07f2a48ed4fe2658a40653aec0b54b, vars: {}, profile: , target: , version: 1.11.2
+[0m14:59:20.600447 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m14:59:20.600971 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m14:59:20.601332 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m14:59:20.661301 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '32b8f959-ce87-44fe-8fe9-c508bab9d3f9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018D058FD750>]}
+[0m14:59:20.807977 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\kba98\.gemini\antigravity\scratch\agri-dwh-foundation\target\manifest.json
+[0m14:59:20.812359 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\kba98\.gemini\antigravity\scratch\agri-dwh-foundation\target\semantic_manifest.json
+[0m14:59:20.932342 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '32b8f959-ce87-44fe-8fe9-c508bab9d3f9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018D05B99E50>]}
+[0m14:59:20.933029 [info ] [MainThread]: Found 12 models, 5 seeds, 14 data tests, 581 macros
+[0m14:59:20.934111 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '32b8f959-ce87-44fe-8fe9-c508bab9d3f9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018D054E4910>]}
+[0m14:59:20.937336 [info ] [MainThread]: 
+[0m14:59:20.938093 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m14:59:20.938729 [info ] [MainThread]: 
+[0m14:59:20.939916 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m14:59:20.947886 [debug] [ThreadPool]: Acquiring new postgres connection 'list_agri_dwh_mart'
+[0m14:59:20.964109 [debug] [ThreadPool]: Acquiring new postgres connection 'list_agri_dwh_raw'
+[0m14:59:20.970024 [debug] [ThreadPool]: Acquiring new postgres connection 'list_agri_dwh_stg'
+[0m14:59:27.057788 [debug] [ThreadPool]: Using postgres connection "list_agri_dwh_mart"
+[0m14:59:27.058864 [debug] [ThreadPool]: Using postgres connection "list_agri_dwh_raw"
+[0m14:59:27.059822 [debug] [ThreadPool]: On list_agri_dwh_mart: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "connection_name": "list_agri_dwh_mart"} */
+select
+      'agri_dwh' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'mart'
+    union all
+    select
+      'agri_dwh' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'mart'
+    union all
+    select
+      'agri_dwh' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'mart'
+  
+[0m14:59:27.060677 [debug] [ThreadPool]: Using postgres connection "list_agri_dwh_stg"
+[0m14:59:27.061620 [debug] [ThreadPool]: On list_agri_dwh_raw: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "connection_name": "list_agri_dwh_raw"} */
+select
+      'agri_dwh' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'raw'
+    union all
+    select
+      'agri_dwh' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'raw'
+    union all
+    select
+      'agri_dwh' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'raw'
+  
+[0m14:59:27.062654 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:59:27.063718 [debug] [ThreadPool]: On list_agri_dwh_stg: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "connection_name": "list_agri_dwh_stg"} */
+select
+      'agri_dwh' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'stg'
+    union all
+    select
+      'agri_dwh' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'stg'
+    union all
+    select
+      'agri_dwh' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'stg'
+  
+[0m14:59:27.064820 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:59:27.069723 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m14:59:27.155435 [debug] [ThreadPool]: SQL status: SELECT 5 in 0.091 seconds
+[0m14:59:27.157094 [debug] [ThreadPool]: On list_agri_dwh_raw: ROLLBACK
+[0m14:59:27.157539 [debug] [ThreadPool]: SQL status: SELECT 13 in 0.095 seconds
+[0m14:59:27.157937 [debug] [ThreadPool]: SQL status: SELECT 3 in 0.088 seconds
+[0m14:59:27.159615 [debug] [ThreadPool]: On list_agri_dwh_mart: ROLLBACK
+[0m14:59:27.161885 [debug] [ThreadPool]: On list_agri_dwh_stg: ROLLBACK
+[0m14:59:27.162779 [debug] [ThreadPool]: On list_agri_dwh_raw: Close
+[0m14:59:27.166100 [debug] [ThreadPool]: On list_agri_dwh_mart: Close
+[0m14:59:27.166560 [debug] [ThreadPool]: On list_agri_dwh_stg: Close
+[0m14:59:27.178230 [debug] [MainThread]: Using postgres connection "master"
+[0m14:59:27.178733 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m14:59:27.179111 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m14:59:27.215866 [debug] [MainThread]: SQL status: SELECT 29 in 0.037 seconds
+[0m14:59:27.223282 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '32b8f959-ce87-44fe-8fe9-c508bab9d3f9', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018D05C1BBA0>]}
+[0m14:59:27.223861 [debug] [MainThread]: On master: ROLLBACK
+[0m14:59:27.225173 [debug] [MainThread]: On master: COMMIT
+[0m14:59:27.225674 [debug] [MainThread]: Using postgres connection "master"
+[0m14:59:27.226032 [debug] [MainThread]: On master: COMMIT
+[0m14:59:27.227803 [debug] [MainThread]: SQL status: COMMIT in 0.001 seconds
+[0m14:59:27.228258 [debug] [MainThread]: On master: Close
+[0m14:59:27.235587 [debug] [Thread-4 (]: Began running node test.agri_dwh.not_null_fact_sales_crop_id.2576da7e48
+[0m14:59:27.236254 [debug] [Thread-3 (]: Began running node test.agri_dwh.not_null_dim_time_date_id.e30bc02c68
+[0m14:59:27.236830 [debug] [Thread-1 (]: Began running node test.agri_dwh.accepted_values_volatility_analysis_risk_category__Low_Risk__Medium_Risk__High_Risk.00b304c081
+[0m14:59:27.237397 [debug] [Thread-2 (]: Began running node test.agri_dwh.assert_positive_logistics_margin
+[0m14:59:27.237926 [info ] [Thread-4 (]: 4 of 14 START test not_null_fact_sales_crop_id ................................. [RUN]
+[0m14:59:27.238392 [info ] [Thread-3 (]: 3 of 14 START test not_null_dim_time_date_id ................................... [RUN]
+[0m14:59:27.239063 [info ] [Thread-1 (]: 1 of 14 START test accepted_values_volatility_analysis_risk_category__Low_Risk__Medium_Risk__High_Risk  [RUN]
+[0m14:59:27.240945 [debug] [Thread-4 (]: Acquiring new postgres connection 'test.agri_dwh.not_null_fact_sales_crop_id.2576da7e48'
+[0m14:59:27.239788 [info ] [Thread-2 (]: 2 of 14 START test assert_positive_logistics_margin ............................ [RUN]
+[0m14:59:27.242131 [debug] [Thread-3 (]: Acquiring new postgres connection 'test.agri_dwh.not_null_dim_time_date_id.e30bc02c68'
+[0m14:59:27.242954 [debug] [Thread-1 (]: Acquiring new postgres connection 'test.agri_dwh.accepted_values_volatility_analysis_risk_category__Low_Risk__Medium_Risk__High_Risk.00b304c081'
+[0m14:59:27.243468 [debug] [Thread-4 (]: Began compiling node test.agri_dwh.not_null_fact_sales_crop_id.2576da7e48
+[0m14:59:27.244132 [debug] [Thread-2 (]: Acquiring new postgres connection 'test.agri_dwh.assert_positive_logistics_margin'
+[0m14:59:27.244711 [debug] [Thread-3 (]: Began compiling node test.agri_dwh.not_null_dim_time_date_id.e30bc02c68
+[0m14:59:27.245223 [debug] [Thread-1 (]: Began compiling node test.agri_dwh.accepted_values_volatility_analysis_risk_category__Low_Risk__Medium_Risk__High_Risk.00b304c081
+[0m14:59:27.272655 [debug] [Thread-4 (]: Writing injected SQL for node "test.agri_dwh.not_null_fact_sales_crop_id.2576da7e48"
+[0m14:59:27.273238 [debug] [Thread-2 (]: Began compiling node test.agri_dwh.assert_positive_logistics_margin
+[0m14:59:27.279059 [debug] [Thread-3 (]: Writing injected SQL for node "test.agri_dwh.not_null_dim_time_date_id.e30bc02c68"
+[0m14:59:27.290492 [debug] [Thread-1 (]: Writing injected SQL for node "test.agri_dwh.accepted_values_volatility_analysis_risk_category__Low_Risk__Medium_Risk__High_Risk.00b304c081"
+[0m14:59:27.295600 [debug] [Thread-2 (]: Writing injected SQL for node "test.agri_dwh.assert_positive_logistics_margin"
+[0m14:59:27.297515 [debug] [Thread-4 (]: Began executing node test.agri_dwh.not_null_fact_sales_crop_id.2576da7e48
+[0m14:59:27.329073 [debug] [Thread-4 (]: Writing runtime sql for node "test.agri_dwh.not_null_fact_sales_crop_id.2576da7e48"
+[0m14:59:27.329757 [debug] [Thread-3 (]: Began executing node test.agri_dwh.not_null_dim_time_date_id.e30bc02c68
+[0m14:59:27.332465 [debug] [Thread-3 (]: Writing runtime sql for node "test.agri_dwh.not_null_dim_time_date_id.e30bc02c68"
+[0m14:59:27.333166 [debug] [Thread-2 (]: Began executing node test.agri_dwh.assert_positive_logistics_margin
+[0m14:59:27.333753 [debug] [Thread-1 (]: Began executing node test.agri_dwh.accepted_values_volatility_analysis_risk_category__Low_Risk__Medium_Risk__High_Risk.00b304c081
+[0m14:59:27.338174 [debug] [Thread-2 (]: Writing runtime sql for node "test.agri_dwh.assert_positive_logistics_margin"
+[0m14:59:27.342151 [debug] [Thread-1 (]: Writing runtime sql for node "test.agri_dwh.accepted_values_volatility_analysis_risk_category__Low_Risk__Medium_Risk__High_Risk.00b304c081"
+[0m14:59:27.343160 [debug] [Thread-4 (]: Using postgres connection "test.agri_dwh.not_null_fact_sales_crop_id.2576da7e48"
+[0m14:59:27.344168 [debug] [Thread-3 (]: Using postgres connection "test.agri_dwh.not_null_dim_time_date_id.e30bc02c68"
+[0m14:59:27.345414 [debug] [Thread-4 (]: On test.agri_dwh.not_null_fact_sales_crop_id.2576da7e48: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "test.agri_dwh.not_null_fact_sales_crop_id.2576da7e48"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select crop_id
+from "agri_dwh"."mart"."fact_sales"
+where crop_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m14:59:27.346435 [debug] [Thread-3 (]: On test.agri_dwh.not_null_dim_time_date_id.e30bc02c68: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "test.agri_dwh.not_null_dim_time_date_id.e30bc02c68"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select date_id
+from "agri_dwh"."mart"."dim_time"
+where date_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m14:59:27.347371 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m14:59:27.348423 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m14:59:27.349555 [debug] [Thread-1 (]: Using postgres connection "test.agri_dwh.accepted_values_volatility_analysis_risk_category__Low_Risk__Medium_Risk__High_Risk.00b304c081"
+[0m14:59:27.350330 [debug] [Thread-2 (]: Using postgres connection "test.agri_dwh.assert_positive_logistics_margin"
+[0m14:59:27.351395 [debug] [Thread-1 (]: On test.agri_dwh.accepted_values_volatility_analysis_risk_category__Low_Risk__Medium_Risk__High_Risk.00b304c081: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "test.agri_dwh.accepted_values_volatility_analysis_risk_category__Low_Risk__Medium_Risk__High_Risk.00b304c081"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with all_values as (
+
+    select
+        risk_category as value_field,
+        count(*) as n_records
+
+    from "agri_dwh"."mart"."volatility_analysis"
+    group by risk_category
+
+)
+
+select *
+from all_values
+where value_field not in (
+    'Low Risk','Medium Risk','High Risk'
+)
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m14:59:27.352665 [debug] [Thread-2 (]: On test.agri_dwh.assert_positive_logistics_margin: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "test.agri_dwh.assert_positive_logistics_margin"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  -- Test to flag negative net margins in logistics view
+-- This is a "warn" severity test usually, as negative margin is possible but should be monitored.
+
+select
+    region,
+    net_margin
+from "agri_dwh"."mart"."logistics_margin"
+where net_margin < 0
+  
+  
+      
+    ) dbt_internal_test
+[0m14:59:27.354223 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m14:59:27.355525 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m14:59:27.389488 [debug] [Thread-4 (]: SQL status: SELECT 1 in 0.042 seconds
+[0m14:59:27.398553 [debug] [Thread-4 (]: On test.agri_dwh.not_null_fact_sales_crop_id.2576da7e48: ROLLBACK
+[0m14:59:27.399340 [debug] [Thread-3 (]: SQL status: SELECT 1 in 0.051 seconds
+[0m14:59:27.403008 [debug] [Thread-3 (]: On test.agri_dwh.not_null_dim_time_date_id.e30bc02c68: ROLLBACK
+[0m14:59:27.404142 [debug] [Thread-4 (]: On test.agri_dwh.not_null_fact_sales_crop_id.2576da7e48: Close
+[0m14:59:27.407537 [debug] [Thread-3 (]: On test.agri_dwh.not_null_dim_time_date_id.e30bc02c68: Close
+[0m14:59:27.406552 [info ] [Thread-4 (]: 4 of 14 PASS not_null_fact_sales_crop_id ....................................... [[32mPASS[0m in 0.17s]
+[0m14:59:27.411950 [debug] [Thread-4 (]: Finished running node test.agri_dwh.not_null_fact_sales_crop_id.2576da7e48
+[0m14:59:27.410332 [info ] [Thread-3 (]: 3 of 14 PASS not_null_dim_time_date_id ......................................... [[32mPASS[0m in 0.17s]
+[0m14:59:27.413638 [debug] [Thread-4 (]: Began running node test.agri_dwh.not_null_fact_sales_date_id.12c332a928
+[0m14:59:27.415994 [debug] [Thread-3 (]: Finished running node test.agri_dwh.not_null_dim_time_date_id.e30bc02c68
+[0m14:59:27.416888 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.063 seconds
+[0m14:59:27.418609 [debug] [Thread-3 (]: Began running node test.agri_dwh.not_null_fact_sales_farm_id.0c56457636
+[0m14:59:27.417655 [info ] [Thread-4 (]: 5 of 14 START test not_null_fact_sales_date_id ................................. [RUN]
+[0m14:59:27.422233 [debug] [Thread-1 (]: On test.agri_dwh.accepted_values_volatility_analysis_risk_category__Low_Risk__Medium_Risk__High_Risk.00b304c081: ROLLBACK
+[0m14:59:27.423738 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.agri_dwh.not_null_fact_sales_crop_id.2576da7e48, now test.agri_dwh.not_null_fact_sales_date_id.12c332a928)
+[0m14:59:27.423049 [info ] [Thread-3 (]: 6 of 14 START test not_null_fact_sales_farm_id ................................. [RUN]
+[0m14:59:27.424835 [debug] [Thread-4 (]: Began compiling node test.agri_dwh.not_null_fact_sales_date_id.12c332a928
+[0m14:59:27.425849 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.agri_dwh.not_null_dim_time_date_id.e30bc02c68, now test.agri_dwh.not_null_fact_sales_farm_id.0c56457636)
+[0m14:59:27.426758 [debug] [Thread-1 (]: On test.agri_dwh.accepted_values_volatility_analysis_risk_category__Low_Risk__Medium_Risk__High_Risk.00b304c081: Close
+[0m14:59:27.432345 [debug] [Thread-4 (]: Writing injected SQL for node "test.agri_dwh.not_null_fact_sales_date_id.12c332a928"
+[0m14:59:27.433014 [debug] [Thread-3 (]: Began compiling node test.agri_dwh.not_null_fact_sales_farm_id.0c56457636
+[0m14:59:27.442212 [debug] [Thread-3 (]: Writing injected SQL for node "test.agri_dwh.not_null_fact_sales_farm_id.0c56457636"
+[0m14:59:27.434300 [info ] [Thread-1 (]: 1 of 14 PASS accepted_values_volatility_analysis_risk_category__Low_Risk__Medium_Risk__High_Risk  [[32mPASS[0m in 0.19s]
+[0m14:59:27.444166 [debug] [Thread-1 (]: Finished running node test.agri_dwh.accepted_values_volatility_analysis_risk_category__Low_Risk__Medium_Risk__High_Risk.00b304c081
+[0m14:59:27.445114 [debug] [Thread-1 (]: Began running node test.agri_dwh.not_null_fact_sales_sale_id.ea1dca7100
+[0m14:59:27.445719 [info ] [Thread-1 (]: 7 of 14 START test not_null_fact_sales_sale_id ................................. [RUN]
+[0m14:59:27.446632 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.agri_dwh.accepted_values_volatility_analysis_risk_category__Low_Risk__Medium_Risk__High_Risk.00b304c081, now test.agri_dwh.not_null_fact_sales_sale_id.ea1dca7100)
+[0m14:59:27.447426 [debug] [Thread-2 (]: SQL status: SELECT 1 in 0.092 seconds
+[0m14:59:27.447971 [debug] [Thread-4 (]: Began executing node test.agri_dwh.not_null_fact_sales_date_id.12c332a928
+[0m14:59:27.448448 [debug] [Thread-1 (]: Began compiling node test.agri_dwh.not_null_fact_sales_sale_id.ea1dca7100
+[0m14:59:27.457048 [debug] [Thread-3 (]: Began executing node test.agri_dwh.not_null_fact_sales_farm_id.0c56457636
+[0m14:59:27.457928 [debug] [Thread-2 (]: On test.agri_dwh.assert_positive_logistics_margin: ROLLBACK
+[0m14:59:27.461035 [debug] [Thread-4 (]: Writing runtime sql for node "test.agri_dwh.not_null_fact_sales_date_id.12c332a928"
+[0m14:59:27.465671 [debug] [Thread-1 (]: Writing injected SQL for node "test.agri_dwh.not_null_fact_sales_sale_id.ea1dca7100"
+[0m14:59:27.468510 [debug] [Thread-3 (]: Writing runtime sql for node "test.agri_dwh.not_null_fact_sales_farm_id.0c56457636"
+[0m14:59:27.470869 [debug] [Thread-2 (]: On test.agri_dwh.assert_positive_logistics_margin: Close
+[0m14:59:27.472820 [info ] [Thread-2 (]: 2 of 14 PASS assert_positive_logistics_margin .................................. [[32mPASS[0m in 0.23s]
+[0m14:59:27.474482 [debug] [Thread-2 (]: Finished running node test.agri_dwh.assert_positive_logistics_margin
+[0m14:59:27.475219 [debug] [Thread-1 (]: Began executing node test.agri_dwh.not_null_fact_sales_sale_id.ea1dca7100
+[0m14:59:27.475881 [debug] [Thread-3 (]: Using postgres connection "test.agri_dwh.not_null_fact_sales_farm_id.0c56457636"
+[0m14:59:27.476548 [debug] [Thread-4 (]: Using postgres connection "test.agri_dwh.not_null_fact_sales_date_id.12c332a928"
+[0m14:59:27.477123 [debug] [Thread-2 (]: Began running node test.agri_dwh.not_null_kpi_monthly_month.511ffff007
+[0m14:59:27.480986 [debug] [Thread-1 (]: Writing runtime sql for node "test.agri_dwh.not_null_fact_sales_sale_id.ea1dca7100"
+[0m14:59:27.481793 [debug] [Thread-3 (]: On test.agri_dwh.not_null_fact_sales_farm_id.0c56457636: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "test.agri_dwh.not_null_fact_sales_farm_id.0c56457636"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select farm_id
+from "agri_dwh"."mart"."fact_sales"
+where farm_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m14:59:27.482449 [debug] [Thread-4 (]: On test.agri_dwh.not_null_fact_sales_date_id.12c332a928: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "test.agri_dwh.not_null_fact_sales_date_id.12c332a928"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select date_id
+from "agri_dwh"."mart"."fact_sales"
+where date_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m14:59:27.483858 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m14:59:27.483101 [info ] [Thread-2 (]: 8 of 14 START test not_null_kpi_monthly_month .................................. [RUN]
+[0m14:59:27.484849 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m14:59:27.486119 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.agri_dwh.assert_positive_logistics_margin, now test.agri_dwh.not_null_kpi_monthly_month.511ffff007)
+[0m14:59:27.487804 [debug] [Thread-1 (]: Using postgres connection "test.agri_dwh.not_null_fact_sales_sale_id.ea1dca7100"
+[0m14:59:27.489411 [debug] [Thread-2 (]: Began compiling node test.agri_dwh.not_null_kpi_monthly_month.511ffff007
+[0m14:59:27.490651 [debug] [Thread-1 (]: On test.agri_dwh.not_null_fact_sales_sale_id.ea1dca7100: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "test.agri_dwh.not_null_fact_sales_sale_id.ea1dca7100"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select sale_id
+from "agri_dwh"."mart"."fact_sales"
+where sale_id is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m14:59:27.500458 [debug] [Thread-2 (]: Writing injected SQL for node "test.agri_dwh.not_null_kpi_monthly_month.511ffff007"
+[0m14:59:27.501288 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:59:27.503489 [debug] [Thread-2 (]: Began executing node test.agri_dwh.not_null_kpi_monthly_month.511ffff007
+[0m14:59:27.507537 [debug] [Thread-2 (]: Writing runtime sql for node "test.agri_dwh.not_null_kpi_monthly_month.511ffff007"
+[0m14:59:27.509997 [debug] [Thread-2 (]: Using postgres connection "test.agri_dwh.not_null_kpi_monthly_month.511ffff007"
+[0m14:59:27.510999 [debug] [Thread-2 (]: On test.agri_dwh.not_null_kpi_monthly_month.511ffff007: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "test.agri_dwh.not_null_kpi_monthly_month.511ffff007"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select month
+from "agri_dwh"."mart"."kpi_monthly"
+where month is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m14:59:27.512310 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m14:59:27.516489 [debug] [Thread-3 (]: SQL status: SELECT 1 in 0.032 seconds
+[0m14:59:27.519348 [debug] [Thread-3 (]: On test.agri_dwh.not_null_fact_sales_farm_id.0c56457636: ROLLBACK
+[0m14:59:27.521909 [debug] [Thread-4 (]: SQL status: SELECT 1 in 0.037 seconds
+[0m14:59:27.522727 [debug] [Thread-3 (]: On test.agri_dwh.not_null_fact_sales_farm_id.0c56457636: Close
+[0m14:59:27.525104 [debug] [Thread-4 (]: On test.agri_dwh.not_null_fact_sales_date_id.12c332a928: ROLLBACK
+[0m14:59:27.527475 [debug] [Thread-4 (]: On test.agri_dwh.not_null_fact_sales_date_id.12c332a928: Close
+[0m14:59:27.526612 [info ] [Thread-3 (]: 6 of 14 PASS not_null_fact_sales_farm_id ....................................... [[32mPASS[0m in 0.10s]
+[0m14:59:27.529619 [debug] [Thread-3 (]: Finished running node test.agri_dwh.not_null_fact_sales_farm_id.0c56457636
+[0m14:59:27.532173 [debug] [Thread-3 (]: Began running node test.agri_dwh.not_null_logistics_margin_region.da2a3f46fa
+[0m14:59:27.531322 [info ] [Thread-4 (]: 5 of 14 PASS not_null_fact_sales_date_id ....................................... [[32mPASS[0m in 0.11s]
+[0m14:59:27.534640 [debug] [Thread-4 (]: Finished running node test.agri_dwh.not_null_fact_sales_date_id.12c332a928
+[0m14:59:27.535438 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.034 seconds
+[0m14:59:27.533603 [info ] [Thread-3 (]: 9 of 14 START test not_null_logistics_margin_region ............................ [RUN]
+[0m14:59:27.537080 [debug] [Thread-4 (]: Began running node test.agri_dwh.relationships_fact_sales_crop_id__crop_id__ref_dim_crop_.f944505f1b
+[0m14:59:27.540363 [debug] [Thread-1 (]: On test.agri_dwh.not_null_fact_sales_sale_id.ea1dca7100: ROLLBACK
+[0m14:59:27.541245 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.agri_dwh.not_null_fact_sales_farm_id.0c56457636, now test.agri_dwh.not_null_logistics_margin_region.da2a3f46fa)
+[0m14:59:27.542138 [info ] [Thread-4 (]: 10 of 14 START test relationships_fact_sales_crop_id__crop_id__ref_dim_crop_ ... [RUN]
+[0m14:59:27.543260 [debug] [Thread-3 (]: Began compiling node test.agri_dwh.not_null_logistics_margin_region.da2a3f46fa
+[0m14:59:27.544190 [debug] [Thread-1 (]: On test.agri_dwh.not_null_fact_sales_sale_id.ea1dca7100: Close
+[0m14:59:27.545252 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.agri_dwh.not_null_fact_sales_date_id.12c332a928, now test.agri_dwh.relationships_fact_sales_crop_id__crop_id__ref_dim_crop_.f944505f1b)
+[0m14:59:27.550285 [debug] [Thread-3 (]: Writing injected SQL for node "test.agri_dwh.not_null_logistics_margin_region.da2a3f46fa"
+[0m14:59:27.551079 [debug] [Thread-4 (]: Began compiling node test.agri_dwh.relationships_fact_sales_crop_id__crop_id__ref_dim_crop_.f944505f1b
+[0m14:59:27.565523 [debug] [Thread-4 (]: Writing injected SQL for node "test.agri_dwh.relationships_fact_sales_crop_id__crop_id__ref_dim_crop_.f944505f1b"
+[0m14:59:27.552818 [info ] [Thread-1 (]: 7 of 14 PASS not_null_fact_sales_sale_id ....................................... [[32mPASS[0m in 0.11s]
+[0m14:59:27.566263 [debug] [Thread-2 (]: SQL status: SELECT 1 in 0.054 seconds
+[0m14:59:27.567248 [debug] [Thread-1 (]: Finished running node test.agri_dwh.not_null_fact_sales_sale_id.ea1dca7100
+[0m14:59:27.568017 [debug] [Thread-3 (]: Began executing node test.agri_dwh.not_null_logistics_margin_region.da2a3f46fa
+[0m14:59:27.570893 [debug] [Thread-2 (]: On test.agri_dwh.not_null_kpi_monthly_month.511ffff007: ROLLBACK
+[0m14:59:27.571828 [debug] [Thread-1 (]: Began running node test.agri_dwh.relationships_fact_sales_date_id__date_id__ref_dim_time_.e52f28538a
+[0m14:59:27.575744 [debug] [Thread-3 (]: Writing runtime sql for node "test.agri_dwh.not_null_logistics_margin_region.da2a3f46fa"
+[0m14:59:27.576748 [debug] [Thread-4 (]: Began executing node test.agri_dwh.relationships_fact_sales_crop_id__crop_id__ref_dim_crop_.f944505f1b
+[0m14:59:27.577681 [info ] [Thread-1 (]: 11 of 14 START test relationships_fact_sales_date_id__date_id__ref_dim_time_ ... [RUN]
+[0m14:59:27.581494 [debug] [Thread-4 (]: Writing runtime sql for node "test.agri_dwh.relationships_fact_sales_crop_id__crop_id__ref_dim_crop_.f944505f1b"
+[0m14:59:27.582204 [debug] [Thread-2 (]: On test.agri_dwh.not_null_kpi_monthly_month.511ffff007: Close
+[0m14:59:27.583126 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.agri_dwh.not_null_fact_sales_sale_id.ea1dca7100, now test.agri_dwh.relationships_fact_sales_date_id__date_id__ref_dim_time_.e52f28538a)
+[0m14:59:27.584472 [debug] [Thread-1 (]: Began compiling node test.agri_dwh.relationships_fact_sales_date_id__date_id__ref_dim_time_.e52f28538a
+[0m14:59:27.586117 [debug] [Thread-3 (]: Using postgres connection "test.agri_dwh.not_null_logistics_margin_region.da2a3f46fa"
+[0m14:59:27.594938 [debug] [Thread-1 (]: Writing injected SQL for node "test.agri_dwh.relationships_fact_sales_date_id__date_id__ref_dim_time_.e52f28538a"
+[0m14:59:27.587676 [info ] [Thread-2 (]: 8 of 14 PASS not_null_kpi_monthly_month ........................................ [[32mPASS[0m in 0.10s]
+[0m14:59:27.596120 [debug] [Thread-3 (]: On test.agri_dwh.not_null_logistics_margin_region.da2a3f46fa: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "test.agri_dwh.not_null_logistics_margin_region.da2a3f46fa"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select region
+from "agri_dwh"."mart"."logistics_margin"
+where region is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m14:59:27.597058 [debug] [Thread-4 (]: Using postgres connection "test.agri_dwh.relationships_fact_sales_crop_id__crop_id__ref_dim_crop_.f944505f1b"
+[0m14:59:27.597876 [debug] [Thread-2 (]: Finished running node test.agri_dwh.not_null_kpi_monthly_month.511ffff007
+[0m14:59:27.598549 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m14:59:27.599049 [debug] [Thread-4 (]: On test.agri_dwh.relationships_fact_sales_crop_id__crop_id__ref_dim_crop_.f944505f1b: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "test.agri_dwh.relationships_fact_sales_crop_id__crop_id__ref_dim_crop_.f944505f1b"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with child as (
+    select crop_id as from_field
+    from "agri_dwh"."mart"."fact_sales"
+    where crop_id is not null
+),
+
+parent as (
+    select crop_id as to_field
+    from "agri_dwh"."mart"."dim_crop"
+)
+
+select
+    from_field
+
+from child
+left join parent
+    on child.from_field = parent.to_field
+
+where parent.to_field is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m14:59:27.599556 [debug] [Thread-1 (]: Began executing node test.agri_dwh.relationships_fact_sales_date_id__date_id__ref_dim_time_.e52f28538a
+[0m14:59:27.600061 [debug] [Thread-2 (]: Began running node test.agri_dwh.relationships_fact_sales_farm_id__farm_id__ref_dim_farm_.c436586f71
+[0m14:59:27.600764 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m14:59:27.605007 [debug] [Thread-1 (]: Writing runtime sql for node "test.agri_dwh.relationships_fact_sales_date_id__date_id__ref_dim_time_.e52f28538a"
+[0m14:59:27.606063 [info ] [Thread-2 (]: 12 of 14 START test relationships_fact_sales_farm_id__farm_id__ref_dim_farm_ ... [RUN]
+[0m14:59:27.607545 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.agri_dwh.not_null_kpi_monthly_month.511ffff007, now test.agri_dwh.relationships_fact_sales_farm_id__farm_id__ref_dim_farm_.c436586f71)
+[0m14:59:27.608379 [debug] [Thread-2 (]: Began compiling node test.agri_dwh.relationships_fact_sales_farm_id__farm_id__ref_dim_farm_.c436586f71
+[0m14:59:27.618821 [debug] [Thread-2 (]: Writing injected SQL for node "test.agri_dwh.relationships_fact_sales_farm_id__farm_id__ref_dim_farm_.c436586f71"
+[0m14:59:27.620326 [debug] [Thread-1 (]: Using postgres connection "test.agri_dwh.relationships_fact_sales_date_id__date_id__ref_dim_time_.e52f28538a"
+[0m14:59:27.621613 [debug] [Thread-1 (]: On test.agri_dwh.relationships_fact_sales_date_id__date_id__ref_dim_time_.e52f28538a: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "test.agri_dwh.relationships_fact_sales_date_id__date_id__ref_dim_time_.e52f28538a"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with child as (
+    select date_id as from_field
+    from "agri_dwh"."mart"."fact_sales"
+    where date_id is not null
+),
+
+parent as (
+    select date_id as to_field
+    from "agri_dwh"."mart"."dim_time"
+)
+
+select
+    from_field
+
+from child
+left join parent
+    on child.from_field = parent.to_field
+
+where parent.to_field is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m14:59:27.622529 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m14:59:27.623628 [debug] [Thread-2 (]: Began executing node test.agri_dwh.relationships_fact_sales_farm_id__farm_id__ref_dim_farm_.c436586f71
+[0m14:59:27.628625 [debug] [Thread-2 (]: Writing runtime sql for node "test.agri_dwh.relationships_fact_sales_farm_id__farm_id__ref_dim_farm_.c436586f71"
+[0m14:59:27.631333 [debug] [Thread-2 (]: Using postgres connection "test.agri_dwh.relationships_fact_sales_farm_id__farm_id__ref_dim_farm_.c436586f71"
+[0m14:59:27.632538 [debug] [Thread-2 (]: On test.agri_dwh.relationships_fact_sales_farm_id__farm_id__ref_dim_farm_.c436586f71: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "test.agri_dwh.relationships_fact_sales_farm_id__farm_id__ref_dim_farm_.c436586f71"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with child as (
+    select farm_id as from_field
+    from "agri_dwh"."mart"."fact_sales"
+    where farm_id is not null
+),
+
+parent as (
+    select farm_id as to_field
+    from "agri_dwh"."mart"."dim_farm"
+)
+
+select
+    from_field
+
+from child
+left join parent
+    on child.from_field = parent.to_field
+
+where parent.to_field is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m14:59:27.633574 [debug] [Thread-2 (]: Opening a new connection, currently in state closed
+[0m14:59:27.634423 [debug] [Thread-3 (]: SQL status: SELECT 1 in 0.036 seconds
+[0m14:59:27.638482 [debug] [Thread-3 (]: On test.agri_dwh.not_null_logistics_margin_region.da2a3f46fa: ROLLBACK
+[0m14:59:27.640548 [debug] [Thread-3 (]: On test.agri_dwh.not_null_logistics_margin_region.da2a3f46fa: Close
+[0m14:59:27.642593 [info ] [Thread-3 (]: 9 of 14 PASS not_null_logistics_margin_region .................................. [[32mPASS[0m in 0.10s]
+[0m14:59:27.644904 [debug] [Thread-3 (]: Finished running node test.agri_dwh.not_null_logistics_margin_region.da2a3f46fa
+[0m14:59:27.646254 [debug] [Thread-3 (]: Began running node test.agri_dwh.unique_dim_time_date_id.5fd866f261
+[0m14:59:27.647783 [debug] [Thread-4 (]: SQL status: SELECT 1 in 0.047 seconds
+[0m14:59:27.647110 [info ] [Thread-3 (]: 13 of 14 START test unique_dim_time_date_id .................................... [RUN]
+[0m14:59:27.650283 [debug] [Thread-4 (]: On test.agri_dwh.relationships_fact_sales_crop_id__crop_id__ref_dim_crop_.f944505f1b: ROLLBACK
+[0m14:59:27.651058 [debug] [Thread-3 (]: Re-using an available connection from the pool (formerly test.agri_dwh.not_null_logistics_margin_region.da2a3f46fa, now test.agri_dwh.unique_dim_time_date_id.5fd866f261)
+[0m14:59:27.651967 [debug] [Thread-3 (]: Began compiling node test.agri_dwh.unique_dim_time_date_id.5fd866f261
+[0m14:59:27.663075 [debug] [Thread-3 (]: Writing injected SQL for node "test.agri_dwh.unique_dim_time_date_id.5fd866f261"
+[0m14:59:27.663593 [debug] [Thread-4 (]: On test.agri_dwh.relationships_fact_sales_crop_id__crop_id__ref_dim_crop_.f944505f1b: Close
+[0m14:59:27.664302 [debug] [Thread-1 (]: SQL status: SELECT 1 in 0.042 seconds
+[0m14:59:27.666670 [debug] [Thread-1 (]: On test.agri_dwh.relationships_fact_sales_date_id__date_id__ref_dim_time_.e52f28538a: ROLLBACK
+[0m14:59:27.667693 [info ] [Thread-4 (]: 10 of 14 PASS relationships_fact_sales_crop_id__crop_id__ref_dim_crop_ ......... [[32mPASS[0m in 0.12s]
+[0m14:59:27.669776 [debug] [Thread-4 (]: Finished running node test.agri_dwh.relationships_fact_sales_crop_id__crop_id__ref_dim_crop_.f944505f1b
+[0m14:59:27.671188 [debug] [Thread-1 (]: On test.agri_dwh.relationships_fact_sales_date_id__date_id__ref_dim_time_.e52f28538a: Close
+[0m14:59:27.672162 [debug] [Thread-4 (]: Began running node test.agri_dwh.unique_fact_sales_sale_id.16dc554bac
+[0m14:59:27.673143 [debug] [Thread-3 (]: Began executing node test.agri_dwh.unique_dim_time_date_id.5fd866f261
+[0m14:59:27.673911 [info ] [Thread-4 (]: 14 of 14 START test unique_fact_sales_sale_id .................................. [RUN]
+[0m14:59:27.679153 [debug] [Thread-3 (]: Writing runtime sql for node "test.agri_dwh.unique_dim_time_date_id.5fd866f261"
+[0m14:59:27.679707 [debug] [Thread-2 (]: SQL status: SELECT 1 in 0.046 seconds
+[0m14:59:27.680408 [debug] [Thread-4 (]: Re-using an available connection from the pool (formerly test.agri_dwh.relationships_fact_sales_crop_id__crop_id__ref_dim_crop_.f944505f1b, now test.agri_dwh.unique_fact_sales_sale_id.16dc554bac)
+[0m14:59:27.675305 [info ] [Thread-1 (]: 11 of 14 PASS relationships_fact_sales_date_id__date_id__ref_dim_time_ ......... [[32mPASS[0m in 0.09s]
+[0m14:59:27.682345 [debug] [Thread-2 (]: On test.agri_dwh.relationships_fact_sales_farm_id__farm_id__ref_dim_farm_.c436586f71: ROLLBACK
+[0m14:59:27.682986 [debug] [Thread-4 (]: Began compiling node test.agri_dwh.unique_fact_sales_sale_id.16dc554bac
+[0m14:59:27.683697 [debug] [Thread-1 (]: Finished running node test.agri_dwh.relationships_fact_sales_date_id__date_id__ref_dim_time_.e52f28538a
+[0m14:59:27.690451 [debug] [Thread-4 (]: Writing injected SQL for node "test.agri_dwh.unique_fact_sales_sale_id.16dc554bac"
+[0m14:59:27.691672 [debug] [Thread-3 (]: Using postgres connection "test.agri_dwh.unique_dim_time_date_id.5fd866f261"
+[0m14:59:27.692530 [debug] [Thread-2 (]: On test.agri_dwh.relationships_fact_sales_farm_id__farm_id__ref_dim_farm_.c436586f71: Close
+[0m14:59:27.693686 [debug] [Thread-3 (]: On test.agri_dwh.unique_dim_time_date_id.5fd866f261: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "test.agri_dwh.unique_dim_time_date_id.5fd866f261"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    date_id as unique_field,
+    count(*) as n_records
+
+from "agri_dwh"."mart"."dim_time"
+where date_id is not null
+group by date_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m14:59:27.695817 [debug] [Thread-3 (]: Opening a new connection, currently in state closed
+[0m14:59:27.695187 [info ] [Thread-2 (]: 12 of 14 PASS relationships_fact_sales_farm_id__farm_id__ref_dim_farm_ ......... [[32mPASS[0m in 0.09s]
+[0m14:59:27.696832 [debug] [Thread-4 (]: Began executing node test.agri_dwh.unique_fact_sales_sale_id.16dc554bac
+[0m14:59:27.698142 [debug] [Thread-2 (]: Finished running node test.agri_dwh.relationships_fact_sales_farm_id__farm_id__ref_dim_farm_.c436586f71
+[0m14:59:27.701856 [debug] [Thread-4 (]: Writing runtime sql for node "test.agri_dwh.unique_fact_sales_sale_id.16dc554bac"
+[0m14:59:27.705112 [debug] [Thread-4 (]: Using postgres connection "test.agri_dwh.unique_fact_sales_sale_id.16dc554bac"
+[0m14:59:27.706016 [debug] [Thread-4 (]: On test.agri_dwh.unique_fact_sales_sale_id.16dc554bac: /* {"app": "dbt", "dbt_version": "1.11.2", "profile_name": "agri_dwh", "target_name": "dev", "node_id": "test.agri_dwh.unique_fact_sales_sale_id.16dc554bac"} */
+
+    select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+select
+    sale_id as unique_field,
+    count(*) as n_records
+
+from "agri_dwh"."mart"."fact_sales"
+where sale_id is not null
+group by sale_id
+having count(*) > 1
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+[0m14:59:27.706724 [debug] [Thread-4 (]: Opening a new connection, currently in state closed
+[0m14:59:27.716476 [debug] [Thread-3 (]: SQL status: SELECT 1 in 0.021 seconds
+[0m14:59:27.718373 [debug] [Thread-3 (]: On test.agri_dwh.unique_dim_time_date_id.5fd866f261: ROLLBACK
+[0m14:59:27.720410 [debug] [Thread-3 (]: On test.agri_dwh.unique_dim_time_date_id.5fd866f261: Close
+[0m14:59:27.722189 [info ] [Thread-3 (]: 13 of 14 PASS unique_dim_time_date_id .......................................... [[32mPASS[0m in 0.07s]
+[0m14:59:27.723846 [debug] [Thread-3 (]: Finished running node test.agri_dwh.unique_dim_time_date_id.5fd866f261
+[0m14:59:27.744096 [debug] [Thread-4 (]: SQL status: SELECT 1 in 0.037 seconds
+[0m14:59:27.745813 [debug] [Thread-4 (]: On test.agri_dwh.unique_fact_sales_sale_id.16dc554bac: ROLLBACK
+[0m14:59:27.747194 [debug] [Thread-4 (]: On test.agri_dwh.unique_fact_sales_sale_id.16dc554bac: Close
+[0m14:59:27.748116 [info ] [Thread-4 (]: 14 of 14 PASS unique_fact_sales_sale_id ........................................ [[32mPASS[0m in 0.07s]
+[0m14:59:27.749117 [debug] [Thread-4 (]: Finished running node test.agri_dwh.unique_fact_sales_sale_id.16dc554bac
+[0m14:59:27.750885 [debug] [MainThread]: On master: COMMIT
+[0m14:59:27.751376 [debug] [MainThread]: Using postgres connection "master"
+[0m14:59:27.751696 [debug] [MainThread]: On master: COMMIT
+[0m14:59:27.751980 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m14:59:27.769761 [debug] [MainThread]: SQL status: COMMIT in 0.018 seconds
+[0m14:59:27.770745 [debug] [MainThread]: On master: Close
+[0m14:59:27.771474 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m14:59:27.771947 [debug] [MainThread]: Connection 'list_agri_dwh_mart' was properly closed.
+[0m14:59:27.772329 [debug] [MainThread]: Connection 'list_agri_dwh_raw' was properly closed.
+[0m14:59:27.772627 [debug] [MainThread]: Connection 'list_agri_dwh_stg' was properly closed.
+[0m14:59:27.772880 [debug] [MainThread]: Connection 'test.agri_dwh.unique_fact_sales_sale_id.16dc554bac' was properly closed.
+[0m14:59:27.773139 [debug] [MainThread]: Connection 'test.agri_dwh.unique_dim_time_date_id.5fd866f261' was properly closed.
+[0m14:59:27.773392 [debug] [MainThread]: Connection 'test.agri_dwh.relationships_fact_sales_date_id__date_id__ref_dim_time_.e52f28538a' was properly closed.
+[0m14:59:27.773811 [debug] [MainThread]: Connection 'test.agri_dwh.relationships_fact_sales_farm_id__farm_id__ref_dim_farm_.c436586f71' was properly closed.
+[0m14:59:27.774190 [info ] [MainThread]: 
+[0m14:59:27.774693 [info ] [MainThread]: Finished running 14 data tests in 0 hours 0 minutes and 6.83 seconds (6.83s).
+[0m14:59:27.777735 [debug] [MainThread]: Command end result
+[0m14:59:27.848329 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\kba98\.gemini\antigravity\scratch\agri-dwh-foundation\target\manifest.json
+[0m14:59:27.851143 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\kba98\.gemini\antigravity\scratch\agri-dwh-foundation\target\semantic_manifest.json
+[0m14:59:27.861302 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\kba98\.gemini\antigravity\scratch\agri-dwh-foundation\target\run_results.json
+[0m14:59:27.861736 [info ] [MainThread]: 
+[0m14:59:27.862816 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m14:59:27.863370 [info ] [MainThread]: 
+[0m14:59:27.863838 [info ] [MainThread]: Done. PASS=14 WARN=0 ERROR=0 SKIP=0 NO-OP=0 TOTAL=14
+[0m14:59:27.864904 [debug] [MainThread]: Command `dbt test` succeeded at 14:59:27.864770 after 8.55 seconds
+[0m14:59:27.865292 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018D0416A750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018D05BABC20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018D05BAA2B0>]}
+[0m14:59:27.865661 [debug] [MainThread]: Flushing usage events
+[0m14:59:28.762219 [debug] [MainThread]: An error was encountered while trying to flush usage events
